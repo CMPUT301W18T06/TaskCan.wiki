@@ -12,28 +12,28 @@
 
 **Sign Out**: the process of declining users access to the TaskCan application.
 
-**Location**: 
+**Location**: the geolocation of a user device
 
-**Search**:
+**Search**: the act of looking for a task out of interest or for bidding
 
-**Contact Information":
+**Contact Information": the information to reach a user 
 
-**Username**:
+**Username**: is a one of the two unique private identifiable information for each user
 
-**Password**:
+**Password**: is a one of the two unique private identifiable information for each user
 
-**Display Name**:
+**Display Name**: is a identifiable information that can be viewed by application users
 
-**Registration**:
+**Registration**: the process of enrollment from a strange entity with the TaskCan application to become a user
 
-**Help**:
+**Task**: is a personal task posted by a Task Requestor and for Task Providers to bid on
 
-**Tasks**:
+**Bid**: is an action of Task Provider to show his or her willingness to bring the task to a completion. 
+         
+         is an amount of currency measured in Canadian Dollars that represents the willingness of the Task Provider
 
-**Bid**:
+**Post**: is a action of Task Requestor to demonstrate the desire of having a task to be completed by having the desire made public
 
-**Post**:
+**Poster**:  refer to the Task Requestor
 
-**Poster**:
-
-**Bidder**:
+**Bidder**: refer to the Task Provider
