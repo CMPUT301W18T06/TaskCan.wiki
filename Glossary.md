@@ -16,7 +16,7 @@
 
 **Search**: the act of looking for a task out of interest or for bidding
 
-**Contact Information": the information to reach a user 
+**Contact Information**: the information to reach a user 
 
 **Username**: is a one of the two unique private identifiable information for each user
 
