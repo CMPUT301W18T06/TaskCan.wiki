@@ -28,7 +28,7 @@
 
 **Task**: is a personal task posted by a Task Requestor and for Task Providers to bid on
 
-**Bid**: is an action of Task Provider to show his or her willingness to bring the task to a completion
+**Bid**: is an action of Task Provider to show his or her willingness to bring the task to a completion\n
          is an amount of currency measured in Canadian Dollars that represents the willingness of the Task Provider
 
 **Post**: is a action of Task Requestor to demonstrate the desire of having a task to be completed by having the desire made public
