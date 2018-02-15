@@ -6,7 +6,15 @@
 
 **Task Provider**: the person whom expressed the desire of completing another requestor's job by publicly engage in bidding on posts in TaskCan applications.
 
-**Task Status**: the stage of which a task is at currently, and it is limited to Bidding, Accepted, Ongoing, and Completed.
+**Task Status**: the stage of which a task is at currently, and it is limited to Requested, Bidded, Assigned or Done.
+
+**Requested**: status of task that is not yet completed.
+
+**Bidded**: status of a task that has at least one bid.
+
+**Assigned**: status of a task that the requester has accepted a bid for. 
+
+**Done**: status of a task that has been completed.
 
 **Sign In**: the process of allowing users to have access to the TaskCan application.
 
@@ -31,8 +39,10 @@
 **Bid**: is an action of Task Provider to show his or her willingness to bring the task to a completion  
          is an amount of currency measured in Canadian Dollars that represents the willingness of the Task Provider
 
-**Post**: is a action of Task Requestor to demonstrate the desire of having a task to be completed by having the desire made public
+**Maximum Bid**: set by task requester as the maximum amount they are willing to pay a for that task. If not set providers can bid up to any amount. 
 
-**Poster**:  refer to the Task Requestor
+**Post**: is a action of Task Requester to demonstrate the desire of having a task to be completed by having the desire made public
+
+**Poster**:  refer to the Task Requester
 
 **Bidder**: refer to the Task Provider
