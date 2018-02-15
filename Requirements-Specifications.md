@@ -28,7 +28,7 @@ Use Case 2: View Task List
 | **Trigger** | Task requester would like to view their own task list  |  
 | **Pre-Condition** | Task requester has tasks posted |  
 | **Post-Condition**| System displays a list of the user's tasks with their titles and statuses | 
-| **Basic Flow** | <ol><li>User indicates they would like to view a list of tasks they have posted.</li><li>System fetches information from database.</li><li>System displays a list of the user's task postings with their titles and statuses.</li></ol> | 
+| **Basic Flow** | <ol><li>User indicates they would like to view a list of their tasks.</li><li>System fetches information from database.</li><li>System displays a list of the user's task postings with their titles and statuses.</li></ol> | 
 | **Exceptions** | &nbsp; &nbsp; 3. User has no task postings. <br> &nbsp; &nbsp; &nbsp; &nbsp; 3.1 No tasks are displayed.|    
 | **Includes** | |  
 | **Extends** | |  
