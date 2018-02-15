@@ -5,13 +5,13 @@ Use Case 1: Add Task
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | User (Task Requester) | 
-| **Goal**   | Add a task to My Tasks |   
+| **Participating Actors**     | Task Requester | 
+| **Goal**   | Add a task to list of tasks |   
 | **Trigger** | Task requester would like to post a task they would like done by task providers |  
 | **Pre-Condition** | Task requester can provide a title (max. 30 characters) and description (max. 300 characters) for the specific task |  
 | **Post-Condition**| Task is added to user's list of tasks  | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Basic Flow** | <ol><li>User indicates they would like to add a new task. </li><li>System prompts for task title and brief description.</li><li>User enters the task details and confirms the posting.</li><li>System adds the new task to user's list of tasks.</li></ol>|
+| **Exceptions** | &nbsp; &nbsp; 3. User does not fill out a title or description <br> &nbsp; &nbsp; &nbsp; &nbsp; 3.1 System indicates the error and prompts the user again. <br> &nbsp; &nbsp; &nbsp; &nbsp; 3.2 User enters the task details and confirms.<br> &nbsp; &nbsp; &nbsp; &nbsp; 3.3 System adds the new task. <br> &nbsp; &nbsp; 4. System is unable to add task. <br> &nbsp; &nbsp; &nbsp; &nbsp; 4.1 System presents an error to the user. |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | |  
@@ -19,17 +19,17 @@ Use Case 1: Add Task
 
 #### US 01.02.01: As a task requester, I want to view a list of my tasks, with their titles and statuses.
 
-Use Case 2: View Tasks
+Use Case 2: View Task List
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     | Task Requester| 
+| **Goal**   | View own list of tasks posted |   
+| **Trigger** | Task requester would like to view their own task list  |  
+| **Pre-Condition** | Task requester has tasks posted |  
+| **Post-Condition**| System displays a list of the user's tasks with their titles and statuses | 
+| **Basic Flow** | <ol><li>User indicates they would like to view a list of tasks they have posted.</li><li>System fetches information from database.</li><li>System displays a list of the user's task postings with their titles and statuses.</li></ol> | 
+| **Exceptions** | &nbsp; &nbsp; 3. User has no task postings. <br> &nbsp; &nbsp; &nbsp; &nbsp; 3.1 No tasks are displayed.|    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -40,7 +40,7 @@ Use Case 3: Edit Task
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
+| **Participating Actors**     | Task Requester| 
 | **Goal**   | |   
 | **Trigger** | |  
 | **Pre-Condition** | |  
@@ -57,7 +57,7 @@ Use Case 4: Delete Task
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
+| **Participating Actors**     | Task Requester| 
 | **Goal**   | |   
 | **Trigger** | |  
 | **Pre-Condition** | |  
@@ -72,11 +72,11 @@ Use Case 4: Delete Task
 
 #### US 02.01.01: As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
 
-Use Case 5: View Details
+Use Case 5: View Task Details
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
+| **Participating Actors**     | Task Requester| 
 | **Goal**   | |   
 | **Trigger** | |  
 | **Pre-Condition** | |  
@@ -93,7 +93,7 @@ Use Case 6: Task Status
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
+| **Participating Actors**     | User (Task Requester or Provider) | 
 | **Goal**   | |   
 | **Trigger** | |  
 | **Pre-Condition** | |  
@@ -112,7 +112,7 @@ Use Case 7: Unique Profile
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
+| **Participating Actors**     | User | 
 | **Goal**   | |   
 | **Trigger** | |  
 | **Pre-Condition** | |  
@@ -129,7 +129,7 @@ Use Case 8: Edit Profile
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
+| **Participating Actors**     | User | 
 | **Goal**   | |   
 | **Trigger** | |  
 | **Pre-Condition** | |  
@@ -146,7 +146,7 @@ Use Case 9: View Profile
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
+| **Participating Actors**     | User | 
 | **Goal**   | |   
 | **Trigger** | |  
 | **Pre-Condition** | |  
