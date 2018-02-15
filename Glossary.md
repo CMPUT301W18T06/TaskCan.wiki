@@ -41,6 +41,8 @@
 
 **Maximum Bid**: set by task requester as the maximum amount they are willing to pay a for that task. If not set providers can bid up to any amount. 
 
+**Current Bid**: is the lowest bid on a task
+
 **Post**: is a action of Task Requester to demonstrate the desire of having a task to be completed by having the desire made public
 
 **Poster**:  refer to the Task Requester
