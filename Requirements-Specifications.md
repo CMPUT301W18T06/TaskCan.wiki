@@ -5,11 +5,11 @@ Use Case 1: Add Task
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
+| **Participating Actors**     | User (Task Requester) | 
+| **Goal**   | Add a task to My Tasks |   
+| **Trigger** | Task requester would like to post a task they would like done by task providers |  
+| **Pre-Condition** | Task requester can provide a title (max. 30 characters) and description (max. 300 characters) for the specific task |  
+| **Post-Condition**| Task is added to user's list of tasks  | 
 | **Basic Flow** | | 
 | **Exceptions** | |    
 | **Includes** | |  
