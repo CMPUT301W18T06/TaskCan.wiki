@@ -1,4 +1,4 @@
-## Task Basics
+# Task Basics
 #### US 01.01.01: As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested. US 01.01.02: As a task requester, I want the maximum length of the task title to be at least 30 characters. US 01.01.03: As a task requester, I want the maximum length of the task description to be at least 300 characters.
 
 Use Case 1: AddTask
@@ -30,7 +30,7 @@ Use Case 2: ViewTaskList
 | **Post-Condition**| System displays a list of the user's tasks with their titles and statuses | 
 | **Basic Flow** |<ol><li>User indicates they would like to view a list of their tasks.</li><li>System fetches information from database.</li><li>System displays a list of the user's task postings with their titles and statuses.</li></ol>| 
 | **Exceptions** | &nbsp; &nbsp; 3. User has no task postings. <br> &nbsp; &nbsp; &nbsp; &nbsp; 3.1 No tasks are displayed.|    
-| **Includes** | |  
+| **Includes** | ViewMyTasks (US 05.04.01)<br>ViewAssignedTasks (US 06.02.01) |  
 | **Extends** | |  
 | **Related Artifacts** | | 
 
@@ -83,7 +83,7 @@ Use Case 5: ViewTaskDetails
 | **Post-Condition**| System displays the taks details to the user | 
 | **Basic Flow** | <ol><li>User selects a task to view.</li><li>System fetches information from database.</li><li>System displays details of the task including title, description, status and lowest bid.</li></ol>|
 | **Exceptions** | &nbsp; &nbsp; 2. System fails to fetch information. <br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 Error is presented to the user. |    
-| **Includes** | |  
+| **Includes** | ViewTaskBids (US 05.05.01) <br>|  
 | **Extends** | |  
 | **Related Artifacts** | | 
 
@@ -100,7 +100,7 @@ Use Case 6: TaskStatus
 | **Post-Condition**| Tasks will show their status of completion | 
 | **Basic Flow** | <ol><li>Task requester posts a task.</li><li>System creates a task with status: requested.</li><li>Task provider bids on the task.</li><li>Task status changes to bidded.</li><li>Task requester accepts a bid on the task.</li><li>Task status changes to assigned.</li><li>Task provider indicates they completed the task.</li><li>Task status changes to done.</li></ol>|
 | **Exceptions** | &nbsp; &nbsp; No exceptions. |    
-| **Includes** | |  
+| **Includes** | TaskStatusCompleted (US 07.01.01) <br>TaskStatusUncompleted (US 07.02.01) |  
 | **Extends** | |  
 | **Related Artifacts** | | 
 
@@ -121,7 +121,7 @@ Use Case 7: UniqueProfile
 | **Exceptions** | &nbsp; &nbsp; 4. System fails to save information. <br> &nbsp; &nbsp; &nbsp; &nbsp; 4.1 Error is presented to the user. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | EditProfile (US 03.02.01) | 
 
 #### US 03.02.01: As a user, I want to edit the contact information in my profile.
 
@@ -156,7 +156,6 @@ Use Case 9: ViewProfile
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
-
 
 ## Searching
 
