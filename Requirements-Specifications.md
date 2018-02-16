@@ -358,13 +358,15 @@ Use Case 21:
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     | Task Requester| 
+| **Goal**   |Task Requester able to change the status of a task from “Assigned” to “Done” |   
+| **Trigger** | N/A|  
+| **Pre-Condition** |Task Requester confirms that their task has been completed |  
+| **Post-Condition**|On success, Task Requester pays the Task Provider and the task remains in the Task Requester’s “Tasks Requested” history and in the Task Provider’s “Tasks Provided” history | 
+| **Basic Flow** |1.	Task Requester goes to the page of a task they requested
+2.	Task Requester changes the status of the task from “Assigned” to “Done”
+ | 
+| **Exceptions** |N/A |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -375,16 +377,18 @@ Use Case 22:
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
+| **Participating Actors**     |Task Requester| 
+| **Goal**   |Task Requester able to change the status of a task from “Assigned” to “Requested”|   
+| **Trigger** |N/A|  
+| **Pre-Condition** |Task Requester confirms that their task has not been completed |  
+| **Post-Condition**|1.	Task Requester goes to the page of a task they requested
+2.	Task Requester changes the status of the task from “Assigned” to “Requested”
+ | 
+| **Basic Flow** |N/A| 
 | **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** |TaskStatusCompleted| 
 
 ## Offline Behaviour
 
@@ -394,13 +398,20 @@ Use Case 23:
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     |Task Requester | 
+| **Goal**   |Task Requester able to add or edit tasks without a network connection and then having them synchronize later when a network connection is established |   
+| **Trigger** |A network connection being established |  
+| **Pre-Condition** |Task Requester has edits to make to a task, or wants to add a new task and doesn’t have a network connectivity |  
+| **Post-Condition**|Either a task is edited, or a new task is added | 
+| **Basic Flow** |1.	Task Requester goes to the page of a task they want to edit, while offline
+2.	Task Requester edits the task 
+3.	When a network connection is established on the device, the edits on the task are synchronized
+
+1.  Task Requester goes to the “New Task” page, while offline
+2.	Task Requester adds a new task
+3.	When a network connection is established on the device, the new task is synchronized
+ | 
+| **Exceptions** |1.	If the task is already accepted, before an edit made by the Task Requester is synchronized to the app, then display an error |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -413,13 +424,17 @@ Use Case 24:
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     |Task Requester | 
+| **Goal**   |Task Requester able to attach one or more photos to a task  |   
+| **Trigger** |Task Requester clicks the “Add Photo” button on the “Edit Task” or “New Task” page |  
+| **Pre-Condition** |Task Requester has a photo they want to post or wants to take a picture with the camera on their device |  
+| **Post-Condition**|On success, the task will now have a photo or multiple photos | 
+| **Basic Flow** |1.	Task Requester goes to the “Edit Task” or “New Task” page of a task they requested
+2.	Task Requester presses the “Add Photo” button 
+3.	Task Requester either takes a photo with their camera or selects a photo they already have on their device
+4.	The selected photo or photos are posted on the “Task Details” page
+ | 
+| **Exceptions** |N/A |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -430,16 +445,18 @@ Use Case 25:
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     |Task Requester and Task Provider | 
+| **Goal**   |Task Requester and Task Provider can view any attached photos for a task |   
+| **Trigger** |N/A |  
+| **Pre-Condition** |Task Requester and Task Provider are on the “Task Details” page |  
+| **Post-Condition**|On success, Task Requester and Task Provider can see the photos on the “Task Details” page | 
+| **Basic Flow** |1.	Task Requester and Task Provider are on the “Task Details” page
+2.	Photos are viewable to the Task Requester and Task Provider
+ | 
+| **Exceptions** |N/A |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** |PostPhoto | 
 
 #### US 09.03.01: As a sys admin, I want each photograph to be under 65536 bytes in size.
 
@@ -447,14 +464,16 @@ Use Case 26:
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
-| **Includes** | |  
+| **Participating Actors**     |Sys Admin | 
+| **Goal**   |Sys Admin can ensure each photo is under 65536 bytes in size  |   
+| **Trigger** |Task Requester or Task Provider attempt to post a task or profile |  
+| **Pre-Condition** |Task Requester or Task Provider have a picture they want to post either via the camera on their device or from a photo they have stored on their device |  
+| **Post-Condition**|On success, all photos that are posted within the app will be less than or equal to 65536 bytes  | 
+| **Basic Flow** |1.	Task Requester or Task Provider attempts to post a task photo or profile photo
+2.	Sys Admin checks if posted photo meets size requirements
+ | 
+| **Exceptions** |1.	If a photo is above 65536 bytes, the Sys Admin will not allow the user to post the photo |    
+| **Includes** |PostPhoto |  
 | **Extends** | |  
 | **Related Artifacts** | | 
 
