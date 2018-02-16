@@ -4,7 +4,7 @@ Welcome to TaskCan Wiki. Please refer to side bar for additional pages.
 1. [Requirements Specifications](../wiki/Requirements-Specifications)
 2. [User Interface Mockup and Storyboard](../wiki/User-Interface-Mockup-and-Storyboard)
 3. [Release Planning](../wiki/Release-Planning)
-4. [Glossary and Information Sources](../wiki/Glossary)
+4. [Glossary and Information Sources](../wiki/Glossary-and-Information-Sources)
 
 ## Project Part 3
 
