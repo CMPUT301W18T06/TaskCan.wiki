@@ -467,7 +467,7 @@ Use Case 27: PostGeoLocation
 | **Category** | **Description** |
 | ------------- |:-------------| 
 | **Participating Actors**     |Task Requester | 
-| **Goal **   |Task Requester able to specify a geographical location on a map related to said task |   
+| **Goal**   |Task Requester able to specify a geographical location on a map related to said task |   
 | **Trigger** |Task Requester or Task Provider click on the “Location” button on the “Task Details” page |  
 | **Pre-Condition** |Task Requester has a geographical location that is related to said task |  
 | **Post-Condition**|On success, Task Requester or Task Provider can view a geographical location of task on a map | 
@@ -484,7 +484,7 @@ Use Case 28: ViewGeoLocation
 | **Category** | **Description** |
 | ------------- |:-------------| 
 | **Participating Actors**     |Task Requester or Task Provider | 
-| **Goal **   |Task Requester or Task Provider able to view a geographical location on a map related to said task |   
+| **Goal**   |Task Requester or Task Provider able to view a geographical location on a map related to said task |   
 | **Trigger** |Task Requester and Task Provider click on the “Task Details” page|  
 | **Pre-Condition** |N/A |  
 | **Post-Condition**|On success, Task Requester and Task Provider can see a map of geographical location on the “Task Details” page | 
