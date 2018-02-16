@@ -24,7 +24,7 @@ Use Case 2: View Task List
 | **Category** | **Description** |
 | ------------- |:-------------| 
 | **Participating Actors**     | Task Requester| 
-| **Goal**   | View own list of tasks posted |   
+| **Goal**   | Display the list of tasks posted by the user to the user |   
 | **Trigger** | Task requester would like to view their own task list  |  
 | **Pre-Condition** | Task requester has tasks posted |  
 | **Post-Condition**| System displays a list of the user's tasks with their titles and statuses | 
@@ -41,8 +41,8 @@ Use Case 3: Edit Task
 | **Category** | **Description** |
 | ------------- |:-------------| 
 | **Participating Actors**     | Task Requester| 
-| **Goal**   | |   
-| **Trigger** | |  
+| **Goal**   | Modify the details of a specific task |   
+| **Trigger** | Task requester would like to modify a task detail |  
 | **Pre-Condition** | |  
 | **Post-Condition**| | 
 | **Basic Flow** | | 
@@ -58,8 +58,8 @@ Use Case 4: Delete Task
 | **Category** | **Description** |
 | ------------- |:-------------| 
 | **Participating Actors**     | Task Requester| 
-| **Goal**   | |   
-| **Trigger** | |  
+| **Goal**   | Remove a task from the task list |   
+| **Trigger** | Task requester would like to delete a task |  
 | **Pre-Condition** | |  
 | **Post-Condition**| | 
 | **Basic Flow** | | 
@@ -76,9 +76,9 @@ Use Case 5: View Task Details
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | Task Requester| 
-| **Goal**   | |   
-| **Trigger** | |  
+| **Participating Actors**     | Task Requester | 
+| **Goal**   | Display the details of a single task to the user |   
+| **Trigger** | User would like to view the details of a specific task |  
 | **Pre-Condition** | |  
 | **Post-Condition**| | 
 | **Basic Flow** | | 
@@ -94,8 +94,8 @@ Use Case 6: Task Status
 | **Category** | **Description** |
 | ------------- |:-------------| 
 | **Participating Actors**     | User (Task Requester or Provider) | 
-| **Goal**   | |   
-| **Trigger** | |  
+| **Goal**   | Tasks will indicate their status based on completion progress |   
+| **Trigger** | Task requester creates a new task |  
 | **Pre-Condition** | |  
 | **Post-Condition**| | 
 | **Basic Flow** | | 
@@ -113,8 +113,8 @@ Use Case 7: Unique Profile
 | **Category** | **Description** |
 | ------------- |:-------------| 
 | **Participating Actors**     | User | 
-| **Goal**   | |   
-| **Trigger** | |  
+| **Goal**   | Each user will have a unique profile |   
+| **Trigger** | User creates an account for the app |  
 | **Pre-Condition** | |  
 | **Post-Condition**| | 
 | **Basic Flow** | | 
@@ -130,8 +130,8 @@ Use Case 8: Edit Profile
 | **Category** | **Description** |
 | ------------- |:-------------| 
 | **Participating Actors**     | User | 
-| **Goal**   | |   
-| **Trigger** | |  
+| **Goal**   | Modify the information in user’s profile |   
+| **Trigger** | User would like to modify the contact information in their profile |  
 | **Pre-Condition** | |  
 | **Post-Condition**| | 
 | **Basic Flow** | | 
@@ -147,8 +147,8 @@ Use Case 9: View Profile
 | **Category** | **Description** |
 | ------------- |:-------------| 
 | **Participating Actors**     | User | 
-| **Goal**   | |   
-| **Trigger** | |  
+| **Goal**   | Display another user’s contact information to the user |   
+| **Trigger** | User would like to view another user’s profile |  
 | **Pre-Condition** | |  
 | **Post-Condition**| | 
 | **Basic Flow** | | 
