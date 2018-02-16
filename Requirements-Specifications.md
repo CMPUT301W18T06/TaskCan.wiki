@@ -474,13 +474,13 @@ Use Case 27:
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal **   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     |Task Requester | 
+| **Goal **   |Task Requester able to specify a geographical location on a map related to said task |   
+| **Trigger** |Task Requester or Task Provider click on the “Location” button on the “Task Details” page |  
+| **Pre-Condition** |Task Requester has a geographical location that is related to said task |  
+| **Post-Condition**|On success, Task Requester or Task Provider can view a geographical location of task on a map | 
+| **Basic Flow** |<ol><li>Task Requester clicks on a said task to view its “Task Details” page</li><li>Task Requester clicks on the “Add Photos” button on the “Task Details” page</li><li>Task Requester specifies a geographical location on a map to displayed to other users</li></ol>| 
+| **Exceptions** |N/A |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
