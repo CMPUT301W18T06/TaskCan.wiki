@@ -307,9 +307,9 @@ Use Case 18: TaskBidDecline
 | **Goal**   | Decline a bid, deleting that bid from the bid list |   
 | **Trigger** | The task requester selects decline bid on a certain bid |  
 | **Pre-Condition** | There is at least one valid bid on the given task. |  
-| **Post-Condition**| The task status is changed to assigned and the other bids are cleared. | 
-| **Basic Flow** | <ol><li>The task requester selects a bid.</li><li>The system prompts the task requester if they wish to accept or decline the bid.</li><li>The task requester clicks 'Accept Bid'.</li><li>The system updates the tasks status to assigned and deletes the other bids.</li><li>The task page is updated to reflect the task changes.</li></ol> | 
-| **Exceptions** | &nbsp; &nbsp; 1. The server cannot be contacted.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 An error message saying, 'No network, try again later' is displayed.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.2 The page remains the same as the bid cannot be accepted currently. |    
+| **Post-Condition**| The declined bid is removed from the bid list. | 
+| **Basic Flow** | <ol><li>The task requester selects a bid.</li><li>The system prompts the task requester if they wish to accept or decline the bid.</li><li>The task requester clicks 'Decline Bid'.</li><li>The system updates bid list by removing that bid.</li><li>The task page is updated to reflect the task changes.</li></ol> | 
+| **Exceptions** | &nbsp; &nbsp; 1. The server cannot be contacted.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 An error message saying, 'No network, try again later' is displayed.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.2 The page remains the same as the bid cannot be declined currently.<br> &nbsp; &nbsp; 2. There is only one bid.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 The task status is set back to requested. |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -318,37 +318,37 @@ Use Case 18: TaskBidDecline
 
 #### US 06.01.01: As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.
 
-Use Case 19:
+Use Case 19: ViewAssignedBids
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     | Task Provider | 
+| **Goal**   | View all tasks that a task provider has been assigned with standard information displayed |   
+| **Trigger** | Task provider filters My Bids to show assigned tasks |  
+| **Pre-Condition** | The server is accessible or a cached version of My Bids. |  
+| **Post-Condition**| All tasks that a task provider has been assigned are displayed with their standard information. | 
+| **Basic Flow** | <ol><li>Task provider selects My Bids.</li><li>Task provider selects 'Assigned'</li><li>System tries to access server and retrieve all tasks they have been assigned.</li><li>System updates local cache with the server data or loads tasks from the cache.</li><li>System displays this list of tasks to the task provider, displaying their standard information.</li></ol>|
+| **Exceptions** | &nbsp; &nbsp; 1. The task provider has not been assigned any tasks.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 Display a message on the My Bids page, saying 'No Tasks'.<br> &nbsp; &nbsp; 2. The server is inaccessible and the cache does not exist.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 Display 'No Tasks' on My Bids page along with a message that the server could not be contacted. |    
 | **Includes** | |  
-| **Extends** | |  
-| **Related Artifacts** | | 
+| **Extends** | ViewMyBids (US 05.02.01) |  
+| **Related Artifacts** | |
 
 #### US 06.02.01: As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.
 
-Use Case 20:
+Use Case 20: ViewAssignedTasks
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     | Task Requester | 
+| **Goal**   | Display all tasks that have status assigned |   
+| **Trigger** | The task requester filters 'My Tasks' to show assigned |  
+| **Pre-Condition** | The server is accessible or a cached version of My Tasks. |  
+| **Post-Condition**| All tasks by the task requester that have status assigned are displayed. | 
+| **Basic Flow** | <ol><li>Task provider selects My Tasks.</li><li>Task provider selects filter assigned.</li><li>System tries to access server and retrieve all tasks that have been assigned.</li><li>System updates local cache with the server data or loads tasks from the cache.</li><li>System displays this list of tasks to the task requester.</li></ol>|
+| **Exceptions** | &nbsp; &nbsp; 1. The task requester has no valid tasks.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 Display a message on the My Tasks page, saying 'No Tasks'.<br> &nbsp; &nbsp; 2. The server is inaccessible and the cache does not exist.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 Display 'No Tasks' on My Tasks page along with a message that the server could not be contacted. |    
 | **Includes** | |  
-| **Extends** | |  
-| **Related Artifacts** | | 
+| **Extends** | ViewMyTasks |  
+| **Related Artifacts** | |
 
 ## Task Done
 
