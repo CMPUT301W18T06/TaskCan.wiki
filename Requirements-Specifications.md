@@ -161,7 +161,7 @@ Use Case 9: View Profile
 
 #### US 04.01.01: As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords.
 
-Use Case 10: SearchAllTasks
+Use Case 10: SearchTasks
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -178,39 +178,39 @@ Use Case 10: SearchAllTasks
 
 #### US 04.02.01: As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any).
 
-Use Case 11:
+Use Case 11: SearchResultInfo
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     | Task Provider | 
+| **Goal**   | Task search results display information for each result, including username, title, status, and lowest bid (if any) |   
+| **Trigger** | Task provider clicked the search button |  
+| **Pre-Condition** | The keywords return a non-empty list of results, username, title, status are not empty for a task |  
+| **Post-Condition**| On click, all specified information is displayed for each search result in the list of all results. | 
+| **Basic Flow** | <ol><li>Task provider enters keywords into search bar.</li><li>Task provider clicks the search button.</li><li>System searches through all tasks creating a returnable list of relevant tasks that have status requested or bidded.</li><li>System displays this list of tasks to the user, displaying the tasks in a readable format.</li><li>System displays the specified information on the search result page</li></ol>|
+| **Exceptions** | N/A |    
 | **Includes** | |  
-| **Extends** | |  
-| **Related Artifacts** | | 
+| **Extends** | SearchTasks |  
+| **Related Artifacts** | |
 
 ## Task Bidding
 
 #### US 05.01.01: As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.
 
-Use Case 12:
+Use Case 12: MakeABid
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     | Task Provider | 
+| **Goal**   | Make a bid on a given task and update the server data |   
+| **Trigger** | Task provider clicks 'Make Bid' on a given task |  
+| **Pre-Condition** | Task provider has selected a task that has status, requested or bidded |  
+| **Post-Condition**| On click, the bid is made and the screen is updated to reflect the new bid. | 
+| **Basic Flow** | <ol><li>Task provider selects a task that has status, requested or bidded.</li><li>Task provider enters a monetary amount into the field available.</li><li>Task provider clicks the 'Make Bid' button.</li><li>System contacts the server and updates the server information with the new bid.</li><li>Activity reloads task data reflecting the new bid that has been made.</li></ol>|
+| **Exceptions** | &nbsp; &nbsp; 1. User enters an invalid monetary amount. <br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 System sends an error message that the amount was invalid. <br> &nbsp; &nbsp; 2. The task provider is unable to connect to the server. <br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 System displays error that it could not contact the server and to try again later. <br> &nbsp; &nbsp; &nbsp; &nbsp; 2.2 Provide option to send once application can contact the server. (To be decided) |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | |
 
 #### US 05.02.01: As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
 
