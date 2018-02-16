@@ -399,8 +399,8 @@ Use Case 23:
 | **Trigger** |A network connection being established |  
 | **Pre-Condition** |Task Requester has edits to make to a task, or wants to add a new task and doesn’t have a network connectivity |  
 | **Post-Condition**|Either a task is edited, or a new task is added | 
-| **Basic Flow** |<ol><li>Task Requester goes to the page of a task they want to edit, while offline</li><li>Task Requester edits the task </li><li>When a network connection is established on the device, the edits on the task are synchronized</li><br></br><li>1.Task Requester goes to the “New Task” page, while offline</li><li>2.Task Requester adds a new task</li><li>3.When a network connection is established on the device, the new task is synchronized</li></ol>| 
-| **Exceptions** |1.	If the task is already accepted, before an edit made by the Task Requester is synchronized to the app, then display an error |    
+| **Basic Flow** |<ol><li>Task Requester goes to the page of a task they want to edit, while offline</li><li>Task Requester edits the task </li><li>When a network connection is established on the device, the edits on the task are synchronized</li></ol><br></br><ol><li>Task Requester goes to the “New Task” page, while offline</li><li>Task Requester adds a new task</li><li>When a network connection is established on the device, the new task is synchronized</li></ol>| 
+| **Exceptions** |1.If the task is already accepted, before an edit made by the Task Requester is synchronized to the app, then display an error |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
