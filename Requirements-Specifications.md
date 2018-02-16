@@ -400,7 +400,7 @@ Use Case 23:
 | **Pre-Condition** |Task Requester has edits to make to a task, or wants to add a new task and doesn’t have a network connectivity |  
 | **Post-Condition**|Either a task is edited, or a new task is added | 
 | **Basic Flow** |<ol><li>Task Requester goes to the page of a task they want to edit, while offline</li><li>Task Requester edits the task </li><li>When a network connection is established on the device, the edits on the task are synchronized</li></ol><br></br><ol><li>Task Requester goes to the “New Task” page, while offline</li><li>Task Requester adds a new task</li><li>When a network connection is established on the device, the new task is synchronized</li></ol>| 
-| **Exceptions** |1.If the task is already accepted, before an edit made by the Task Requester is synchronized to the app, then display an error |    
+| **Exceptions** |1. If the task is already accepted, before an edit made by the Task Requester is synchronized to the app, then display an error |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -418,11 +418,7 @@ Use Case 24:
 | **Trigger** |Task Requester clicks the “Add Photo” button on the “Edit Task” or “New Task” page |  
 | **Pre-Condition** |Task Requester has a photo they want to post or wants to take a picture with the camera on their device |  
 | **Post-Condition**|On success, the task will now have a photo or multiple photos | 
-| **Basic Flow** |1.	Task Requester goes to the “Edit Task” or “New Task” page of a task they requested
-2.	Task Requester presses the “Add Photo” button 
-3.	Task Requester either takes a photo with their camera or selects a photo they already have on their device
-4.	The selected photo or photos are posted on the “Task Details” page
- | 
+| **Basic Flow** |<ol><li>Task Requester goes to the “Edit Task” or “New Task” page of a task they requested</li><li>Task Requester presses the “Add Photo” button</li><li>Task Requester either takes a photo with their camera or selects a photo they already have on their device</li><li>The selected photo or photos are posted on the “Task Details” page</li></ol>| 
 | **Exceptions** |N/A |    
 | **Includes** | |  
 | **Extends** | |  
@@ -439,9 +435,7 @@ Use Case 25:
 | **Trigger** |N/A |  
 | **Pre-Condition** |Task Requester and Task Provider are on the “Task Details” page |  
 | **Post-Condition**|On success, Task Requester and Task Provider can see the photos on the “Task Details” page | 
-| **Basic Flow** |1.	Task Requester and Task Provider are on the “Task Details” page
-2.	Photos are viewable to the Task Requester and Task Provider
- | 
+| **Basic Flow** |<ol><li>Task Requester and Task Provider are on the “Task Details” page</li><li>Photos are viewable to the Task Requester and Task Provider</li></ol>| 
 | **Exceptions** |N/A |    
 | **Includes** | |  
 | **Extends** | |  
@@ -458,10 +452,8 @@ Use Case 26:
 | **Trigger** |Task Requester or Task Provider attempt to post a task or profile |  
 | **Pre-Condition** |Task Requester or Task Provider have a picture they want to post either via the camera on their device or from a photo they have stored on their device |  
 | **Post-Condition**|On success, all photos that are posted within the app will be less than or equal to 65536 bytes  | 
-| **Basic Flow** |1.	Task Requester or Task Provider attempts to post a task photo or profile photo
-2.	Sys Admin checks if posted photo meets size requirements
- | 
-| **Exceptions** |1.	If a photo is above 65536 bytes, the Sys Admin will not allow the user to post the photo |    
+| **Basic Flow** |<ol><li>Task Requester or Task Provider attempts to post a task photo or profile photo</li><li>Sys Admin checks if posted photo meets size requirements</li></ol>| 
+| **Exceptions** |1. If a photo is above 65536 bytes, the Sys Admin will not allow the user to post the photo |    
 | **Includes** |PostPhoto |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -491,16 +483,16 @@ Use Case 28:
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal **   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     |Task Requester or Task Provider | 
+| **Goal **   |Task Requester or Task Provider able to view a geographical location on a map related to said task |   
+| **Trigger** |N/A |  
+| **Pre-Condition** |Task Requester and Task Provider are on the “Task Details” page |  
+| **Post-Condition**|On success, Task Requester and Task Provider can see a map of geographical location on the “Task Details” page | 
+| **Basic Flow** |<ol><li>Task Requester and Task Provider are on the “Task Details” page</li><li>Map of geographical location is viewable to the Task Requester and Task Provider</li></ol>| 
+| **Exceptions** |N/A |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** |PostGeoLocation (US 10.01.01) | 
 
 #### US 10.03.01: As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.
 
@@ -508,13 +500,13 @@ Use Case 29:
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     |Task Provider | 
+| **Goal**   |See a map of tasks that are not completed within a 5km radius of the Task Provider |   
+| **Trigger** |Task Provider clicks the “Map” button on the home screen  |  
+| **Pre-Condition** |Task Provider’s device must allow the app to track their current location |  
+| **Post-Condition**|On success, a map of tasks in a 5km radius of the Task Provider will be displayed | 
+| **Basic Flow** |<ol><li>Task Provider clicks the “Map” button on the home screen</li><li>App displays the Task Provider’s current location</li><li>A map of tasks in a 5km radius of the Task Provider will be displayed</li></ol>| 
+| **Exceptions** |1. If the Task Provider’s device does not allow the app to track their location, either ask the Task Provider to grant the app that right or display an error |    
 | **Includes** | |  
-| **Extends** | |  
+| **Extends** |PostGeoLocation (US 10.01.01) |  
 | **Related Artifacts** | | 
