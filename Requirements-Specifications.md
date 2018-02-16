@@ -43,8 +43,8 @@ Use Case 3: Edit Task
 | **Participating Actors**     | Task Requester| 
 | **Goal**   | Modify the details of a specific task |   
 | **Trigger** | Task requester would like to modify a task detail |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
+| **Pre-Condition** | Task requester has at least one task to edit |  
+| **Post-Condition**| Task details are updated to reflect user changes | 
 | **Basic Flow** | | 
 | **Exceptions** | |    
 | **Includes** | |  
@@ -60,8 +60,8 @@ Use Case 4: Delete Task
 | **Participating Actors**     | Task Requester| 
 | **Goal**   | Remove a task from the task list |   
 | **Trigger** | Task requester would like to delete a task |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
+| **Pre-Condition** | Task requester has at least one task to remove |  
+| **Post-Condition**| Specific task is removed from user’s list of tasks | 
 | **Basic Flow** | | 
 | **Exceptions** | |    
 | **Includes** | |  
@@ -79,8 +79,8 @@ Use Case 5: View Task Details
 | **Participating Actors**     | Task Requester | 
 | **Goal**   | Display the details of a single task to the user |   
 | **Trigger** | User would like to view the details of a specific task |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
+| **Pre-Condition** | User knows which task they would like to view |  
+| **Post-Condition**| System displays the taks details to the user | 
 | **Basic Flow** | | 
 | **Exceptions** | |    
 | **Includes** | |  
@@ -96,8 +96,8 @@ Use Case 6: Task Status
 | **Participating Actors**     | User (Task Requester or Provider) | 
 | **Goal**   | Tasks will indicate their status based on completion progress |   
 | **Trigger** | Task requester creates a new task |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
+| **Pre-Condition** | There is at least one task |  
+| **Post-Condition**| Tasks will show their status of completion | 
 | **Basic Flow** | | 
 | **Exceptions** | |    
 | **Includes** | |  
@@ -115,8 +115,8 @@ Use Case 7: Unique Profile
 | **Participating Actors**     | User | 
 | **Goal**   | Each user will have a unique profile |   
 | **Trigger** | User creates an account for the app |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
+| **Pre-Condition** | N/A |  
+| **Post-Condition**| User will have a unique profile | 
 | **Basic Flow** | | 
 | **Exceptions** | |    
 | **Includes** | |  
@@ -132,8 +132,8 @@ Use Case 8: Edit Profile
 | **Participating Actors**     | User | 
 | **Goal**   | Modify the information in user’s profile |   
 | **Trigger** | User would like to modify the contact information in their profile |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
+| **Pre-Condition** | N/A |  
+| **Post-Condition**| User profile is updated to reflect changes made by the user | 
 | **Basic Flow** | | 
 | **Exceptions** | |    
 | **Includes** | |  
@@ -149,8 +149,8 @@ Use Case 9: View Profile
 | **Participating Actors**     | User | 
 | **Goal**   | Display another user’s contact information to the user |   
 | **Trigger** | User would like to view another user’s profile |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
+| **Pre-Condition** | Username is shown and profile is accessible by the user |  
+| **Post-Condition**| System displays another user’s contact information to the user | 
 | **Basic Flow** | | 
 | **Exceptions** | |    
 | **Includes** | |  
