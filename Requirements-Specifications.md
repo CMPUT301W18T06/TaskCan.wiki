@@ -11,7 +11,7 @@ Use Case 1: AddTask
 | **Pre-Condition** | Task requester can provide a title (max. 30 characters) and description (max. 300 characters) for the specific task |  
 | **Post-Condition**| Task is added to user's list of tasks  | 
 | **Basic Flow** | <ol><li>User indicates they would like to add a new task. </li><li>System prompts for task title and brief description.</li><li>User enters the task details and confirms the posting.</li><li>System adds the new task to user's list of tasks.</li></ol>|
-| **Exceptions** | &nbsp; &nbsp; 3. User does not fill out a title or description <br> &nbsp; &nbsp; &nbsp; &nbsp; 3.1 System indicates the error and prompts the user again. <br> &nbsp; &nbsp; &nbsp; &nbsp; 3.2 User enters the task details and confirms.<br> &nbsp; &nbsp; &nbsp; &nbsp; 3.3 System adds the new task. <br> &nbsp; &nbsp; 4. System is unable to add task. <br> &nbsp; &nbsp; &nbsp; &nbsp; 4.1 System presents an error to the user. |    
+| **Exceptions** | &nbsp; &nbsp; 3. User does not fill out a title or description OR character limit exceeded.<br> &nbsp; &nbsp; &nbsp; &nbsp; 3.1 System indicates the error and prompts the user again. <br> &nbsp; &nbsp; &nbsp; &nbsp; 3.2 User enters the task details and confirms.<br> &nbsp; &nbsp; &nbsp; &nbsp; 3.3 System adds the new task. <br> &nbsp; &nbsp; 4. System is unable to add task. <br> &nbsp; &nbsp; &nbsp; &nbsp; 4.1 System presents an error to the user. |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | |  
@@ -46,7 +46,7 @@ Use Case 3: EditTask
 | **Pre-Condition** | Task requester has at least one task to edit |  
 | **Post-Condition**| Task details are updated to reflect user changes | 
 | **Basic Flow** | <ol><li>User selects a task to edit.</li><li>System prompts for task title and brief description.</li><li>System prompts the user to edit the details.</li><li>User modifies the details and confirms changes.</li><li>System updates the changes made to task details.</li></ol>|
-| **Exceptions** | |    
+| **Exceptions** | &nbsp; &nbsp; 2. User cancels modification. <br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 System closes prompt and makes no changes to the task. <br> &nbsp; &nbsp; 4. System fails to update profile changes. <br> &nbsp; &nbsp; &nbsp; &nbsp; 4.1 System presents an error to the user. |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -63,7 +63,7 @@ Use Case 4: DeleteTask
 | **Pre-Condition** | Task requester has at least one task to remove |  
 | **Post-Condition**| Specific task is removed from user’s list of tasks | 
 | **Basic Flow** | <ol><li>User selects a task to delete.</li><li>System asks user to confirm deletion.</li><li>User confirms.</li><li>System removes task from user task list.</li></ol>|
-| **Exceptions** | |    
+| **Exceptions** | &nbsp; &nbsp; 2. User cancels task deletion. <br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 System closes prompt and makes no changes to task list. |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -82,7 +82,7 @@ Use Case 5: ViewTaskDetails
 | **Pre-Condition** | User knows which task they would like to view |  
 | **Post-Condition**| System displays the taks details to the user | 
 | **Basic Flow** | <ol><li>User selects a task to view.</li><li>System fetches information from database.</li><li>System displays details of the task including title, description, status and lowest bid.</li></ol>|
-| **Exceptions** | |    
+| **Exceptions** | &nbsp; &nbsp; 2. System fails to fetch information. <br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 Error is presented to the user. |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -99,7 +99,7 @@ Use Case 6: TaskStatus
 | **Pre-Condition** | There is at least one task |  
 | **Post-Condition**| Tasks will show their status of completion | 
 | **Basic Flow** | <ol><li>Task requester posts a task.</li><li>System creates a task with status: requested.</li><li>Task provider bids on the task.</li><li>Task status changes to bidded.</li><li>Task requester accepts a bid on the task.</li><li>Task status changes to assigned.</li><li>Task provider indicates they completed the task.</li><li>Task status changes to done.</li></ol>|
-| **Exceptions** | |    
+| **Exceptions** | &nbsp; &nbsp; No exceptions. |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -118,7 +118,7 @@ Use Case 7: UniqueProfile
 | **Pre-Condition** | N/A |  
 | **Post-Condition**| User will have a unique profile | 
 | **Basic Flow** | <ol><li>User creates an account.</li><li>System prompts user for contact information.</li><li>User enters contact information and confirms.</li><li>System creates user profile.</li></ol>|
-| **Exceptions** | |    
+| **Exceptions** | &nbsp; &nbsp; 4. System fails to save information. <br> &nbsp; &nbsp; &nbsp; &nbsp; 4.1 Error is presented to the user. |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -135,7 +135,7 @@ Use Case 8: EditProfile
 | **Pre-Condition** | N/A |  
 | **Post-Condition**| User profile is updated to reflect changes made by the user | 
 | **Basic Flow** | <ol><li>User indicates they want to modify details in their profile.</li><li>System prompts user to edit details.</li><li>User modifies their contact information and confirms changes.</li><li>System updates user profile to reflect changes made.</li></ol>|
-| **Exceptions** | |    
+| **Exceptions** | &nbsp; &nbsp; 2. User cancels modification. <br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 System closes prompt and makes no changes to user profile. |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -152,10 +152,11 @@ Use Case 9: ViewProfile
 | **Pre-Condition** | Username is shown and profile is accessible by the user |  
 | **Post-Condition**| System displays another user’s contact information to the user | 
 | **Basic Flow** | <ol><li>User indicates they want to view the profile of a username.</li><li>System fetches information from database.</li><li>System displays that user’s contact information to the user.</li></ol>|
-| **Exceptions** | |    
+| **Exceptions** | &nbsp; &nbsp; 4. System fails to retrieve information. <br> &nbsp; &nbsp; &nbsp; &nbsp; 4.1 Error is presented to the user. |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
+
 
 ## Searching
 
