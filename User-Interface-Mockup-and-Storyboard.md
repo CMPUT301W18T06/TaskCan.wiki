@@ -8,4 +8,4 @@
 #### High quality images are located in 'TaskCan/Documentation' folder
 
 [mockup]: https://github.com/CMPUT301W18T06/TaskCan/blob/master/Documentation/TaskCanMockup.png
-[storyboard]: https://github.com/CMPUT301W18T06/TaskCan/blob/master/Documentation/TaskCanStoryboard.png 
+[storyboard]: https://github.com/CMPUT301W18T06/TaskCan/blob/master/Documentation/TaskCanStoryBoard.png 
