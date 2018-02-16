@@ -363,9 +363,8 @@ Use Case 21:
 | **Trigger** | N/A|  
 | **Pre-Condition** |Task Requester confirms that their task has been completed |  
 | **Post-Condition**|On success, Task Requester pays the Task Provider and the task remains in the Task Requester’s “Tasks Requested” history and in the Task Provider’s “Tasks Provided” history | 
-| **Basic Flow** |1.	Task Requester goes to the page of a task they requested
-2.	Task Requester changes the status of the task from “Assigned” to “Done”
- | 
+| **Basic Flow** |<ol><li>1.Task Requester goes to the page of a task they requested</li>
+<li>2.Task Requester changes the status of the task from “Assigned” to “Done”</li></ol>| 
 | **Exceptions** |N/A |    
 | **Includes** | |  
 | **Extends** | |  
