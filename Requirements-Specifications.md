@@ -363,7 +363,7 @@ Use Case 21:
 | **Trigger** | N/A|  
 | **Pre-Condition** |Task Requester confirms that their task has been completed |  
 | **Post-Condition**|On success, Task Requester pays the Task Provider and the task remains in the Task Requester’s “Tasks Requested” history and in the Task Provider’s “Tasks Provided” history | 
-| **Basic Flow** |<ol><li>1.Task Requester goes to the page of a task they requested</li><li>2.Task Requester changes the status of the task from “Assigned” to “Done”</li></ol>| 
+| **Basic Flow** |<ol><li>Task Requester goes to the page of a task they requested</li><li>Task Requester changes the status of the task from “Assigned” to “Done”</li></ol>| 
 | **Exceptions** |N/A |    
 | **Includes** | |  
 | **Extends** | |  
@@ -379,7 +379,7 @@ Use Case 22:
 | **Goal**   |Task Requester able to change the status of a task from “Assigned” to “Requested”|   
 | **Trigger** |N/A|  
 | **Pre-Condition** |Task Requester confirms that their task has not been completed |  
-| **Post-Condition**|<ol><li>1.	Task Requester goes to the page of a task they requested</li><li>2.Task Requester changes the status of the task from “Assigned” to “Requested”</li></ol>| 
+| **Post-Condition**|<ol><li>Task Requester goes to the page of a task they requested</li><li>Task Requester changes the status of the task from “Assigned” to “Requested”</li></ol>| 
 | **Basic Flow** |N/A| 
 | **Exceptions** | |    
 | **Includes** | |  
@@ -399,9 +399,7 @@ Use Case 23:
 | **Trigger** |A network connection being established |  
 | **Pre-Condition** |Task Requester has edits to make to a task, or wants to add a new task and doesn’t have a network connectivity |  
 | **Post-Condition**|Either a task is edited, or a new task is added | 
-| **Basic Flow** |<ol><li>1.Task Requester goes to the page of a task they want to edit, while offline</li><li>2.Task Requester edits the task </li><li>3.When a network connection is established on the device, the edits on the task are synchronized</li></ol>
-
-<ol><li>1.Task Requester goes to the “New Task” page, while offline</li><li>2.Task Requester adds a new task</li><li>3.When a network connection is established on the device, the new task is synchronized</li></ol>| 
+| **Basic Flow** |<ol><li>Task Requester goes to the page of a task they want to edit, while offline</li><li>Task Requester edits the task </li><li>When a network connection is established on the device, the edits on the task are synchronized</li><br></br><li>1.Task Requester goes to the “New Task” page, while offline</li><li>2.Task Requester adds a new task</li><li>3.When a network connection is established on the device, the new task is synchronized</li></ol>| 
 | **Exceptions** |1.	If the task is already accepted, before an edit made by the Task Requester is synchronized to the app, then display an error |    
 | **Includes** | |  
 | **Extends** | |  
