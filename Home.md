@@ -1,5 +1,8 @@
 Welcome to TaskCan Wiki. Please refer to side bar for additional pages.
 
+## Timeline and Minutes
+[Timeline and Minutes](../wiki/Timeline-and-Minutes)
+
 ## Project Part 2
 1. [Requirements Specifications](../wiki/Requirements-Specifications)
 2. [User Interface Mockup and Storyboard](../wiki/User-Interface-Mockup-and-Storyboard)
