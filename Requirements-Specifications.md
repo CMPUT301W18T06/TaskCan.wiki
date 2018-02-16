@@ -207,109 +207,109 @@ Use Case 12: MakeABid
 | **Pre-Condition** | Task provider has selected a task that has status, requested or bidded |  
 | **Post-Condition**| On click, the bid is made and the screen is updated to reflect the new bid. | 
 | **Basic Flow** | <ol><li>Task provider selects a task that has status, requested or bidded.</li><li>Task provider enters a monetary amount into the field available.</li><li>Task provider clicks the 'Make Bid' button.</li><li>System contacts the server and updates the server information with the new bid.</li><li>Activity reloads task data reflecting the new bid that has been made.</li></ol>|
-| **Exceptions** | <ol><li>User enters an invalid monetary amount.<ol><li>System sends an error message that the amount was invalid.</li></ol></li><li>The task provider is unable to connect to the server.<ol><li>System displays error that it could not contact the server and to try again later.</li><li>Provide option to send once application can contact the server. (To be decided)</li></ol></li></ol> |    
+| **Exceptions** | &nbsp; &nbsp; 1. User enters an invalid monetary amount.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 System sends an error message that the amount was invalid.<br> &nbsp; &nbsp; 2. The task provider is unable to connect to the server.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 System displays error that it could not contact the server and to try again later.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.2 Provide option to send once application can contact the server. (To be decided) |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | |
 
 #### US 05.02.01: As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
 
-Use Case 13:
+Use Case 13: ViewMyBids
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     | Task Provider | 
+| **Goal**   | View all tasks that a task provider has bid on previously with standard information about the task |   
+| **Trigger** | Task provider clicks on My Bids |  
+| **Pre-Condition** | The server is accessible or a cached version of My Bids. |  
+| **Post-Condition**| All tasks that a task provider has bid on are displayed with their standard information. | 
+| **Basic Flow** | <ol><li>Task provider selects My Bids.</li><li>System tries to access server and retrieve all tasks they have bid on.</li><li>System updates local cache with the server data or loads tasks from the cache.</li><li>System displays this list of tasks to the task provider, displaying their standard information.</li></ol>|
+| **Exceptions** | &nbsp; &nbsp; 1. The task provider has not bid on any tasks.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 Display a message on the My Bids page, saying 'No Tasks'.<br> &nbsp; &nbsp; 2. The server is inaccessible and the cache does not exist.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 Display 'No Tasks' on My Bids page along with a message that the server could not be contacted. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | |
 
 #### US 05.03.01: As a task requester, I want to be notified of a bid on my tasks.
 
-Use Case 14:
+Use Case 14: BidNotification
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     | Task Requester, Task Provider | 
+| **Goal**   | Send a notification to the device when there is a new bid on the requester's tasks |   
+| **Trigger** | A task provider has bid on a task requester's task |  
+| **Pre-Condition** | A bid has been placed on a task. |  
+| **Post-Condition**| The task requester's device has a notification that a bid has been placed. | 
+| **Basic Flow** | <ol><li>A task provider places a bid on a given task.</li><li>The system pushes this data to the task requester's device</li><li>The task requester's device displays a notification upon this data being received</li></ol> | 
+| **Exceptions** | &nbsp; &nbsp; 1. The server cannot access the task requester's device.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 The server attempts to send the data at a timed interval until received.<br> &nbsp; &nbsp; 2. Notifications are turned off by the requester.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 The app places a red dot on their profile so the requester can see that they have received a bid when they open the app. |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
 
 #### US 05.04.01: As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.
 
-Use Case 15:
+Use Case 15: ViewMyTasks
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     | Task Requester | 
+| **Goal**   | Display all tasks that have status bidded |   
+| **Trigger** | The task requester clicks on 'My Tasks' |  
+| **Pre-Condition** | The server is accessible or a cached version of My Tasks. |  
+| **Post-Condition**| All tasks by the task requester that have status bidded are displayed. | 
+| **Basic Flow** | <ol><li>Task provider selects My Tasks.</li><li>System tries to access server and retrieve all tasks that have been bid on.</li><li>System updates local cache with the server data or loads tasks from the cache.</li><li>System displays this list of tasks to the task requester.</li></ol>|
+| **Exceptions** | &nbsp; &nbsp; 1. The task requester has no valid tasks.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 Display a message on the My Tasks page, saying 'No Tasks'.<br> &nbsp; &nbsp; 2. The server is inaccessible and the cache does not exist.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 Display 'No Tasks' on My Tasks page along with a message that the server could not be contacted. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | |
 
 #### US 05.05.01: As a task requester, I want to view the bids on one of my tasks.
 
-Use Case 16:
+Use Case 16: ViewTaskBids
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     | Task Requester | 
+| **Goal**   | Display all tasks on a given task requester's task |   
+| **Trigger** | The task requester selects a task from the My Tasks page. |  
+| **Pre-Condition** | The task has a bid. |  
+| **Post-Condition**| All bids are displayed. | 
+| **Basic Flow** | <ol><li>Task requester selects a task from the My Tasks list</li><li>System loads data for that task.</li><li>System displays that task with a list of all bids.</li></ol> | 
+| **Exceptions** | &nbsp; &nbsp; 1. The task has status requested.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 Displays an empty list under bidding history.<br> &nbsp; &nbsp; 2. System cannot load data from server or cache on task with status bidded.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 Display error message that data cannot be found.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.2 Update local data once server is reachable |
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
 
 #### US 05.06.01: As a task requester, I want to accept a bid on one of my tasks, setting its status to assigned, and clearing any other bids on that task.
 
-Use Case 17:
+Use Case 17: TaskBidAccept
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     | Task Requester | 
+| **Goal**   | Accept a bid, changing a tasks status to assigned and clearing the other bids |   
+| **Trigger** | The task requester selects accept bid on a certain bid |  
+| **Pre-Condition** | There is at least one valid bid on the given task. |  
+| **Post-Condition**| The task status is changed to assigned and the other bids are cleared. | 
+| **Basic Flow** | <ol><li>The task requester selects a bid.</li><li>The system prompts the task requester if they wish to accept or decline the bid.</li><li>The task requester clicks 'Accept Bid'.</li><li>The system updates the tasks status to assigned and deletes the other bids.</li><li>The task page is updated to reflect the task changes.</li></ol> | 
+| **Exceptions** | &nbsp; &nbsp; 1. The server cannot be contacted.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 An error message saying, 'No network, try again later' is displayed.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.2 The page remains the same as the bid cannot be accepted currently. |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
 
 #### US 05.07.01: As a task requester, I want to decline a bid on one of my tasks.
 
-Use Case 18:
+Use Case 18: TaskBidDecline
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal **   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     | Task Requester | 
+| **Goal**   | Decline a bid, deleting that bid from the bid list |   
+| **Trigger** | The task requester selects decline bid on a certain bid |  
+| **Pre-Condition** | There is at least one valid bid on the given task. |  
+| **Post-Condition**| The task status is changed to assigned and the other bids are cleared. | 
+| **Basic Flow** | <ol><li>The task requester selects a bid.</li><li>The system prompts the task requester if they wish to accept or decline the bid.</li><li>The task requester clicks 'Accept Bid'.</li><li>The system updates the tasks status to assigned and deletes the other bids.</li><li>The task page is updated to reflect the task changes.</li></ol> | 
+| **Exceptions** | &nbsp; &nbsp; 1. The server cannot be contacted.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 An error message saying, 'No network, try again later' is displayed.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.2 The page remains the same as the bid cannot be accepted currently. |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
