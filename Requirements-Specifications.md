@@ -360,11 +360,11 @@ Use Case 21:
 | ------------- |:-------------| 
 | **Participating Actors**     | Task Requester| 
 | **Goal**   |Task Requester able to change the status of a task from “Assigned” to “Done” |   
-| **Trigger** | N/A|  
-| **Pre-Condition** |Task Requester confirms that their task has been completed |  
+| **Trigger** |Task Requester confirms that their task has been completed|  
+| **Pre-Condition** |N/A|  
 | **Post-Condition**|On success, Task Requester pays the Task Provider and the task remains in the Task Requester’s “Tasks Requested” history and in the Task Provider’s “Tasks Provided” history | 
 | **Basic Flow** |<ol><li>Task Requester goes to the page of a task they requested</li><li>Task Requester changes the status of the task from “Assigned” to “Done”</li></ol>| 
-| **Exceptions** |N/A |    
+| **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -377,14 +377,14 @@ Use Case 22:
 | ------------- |:-------------| 
 | **Participating Actors**     |Task Requester| 
 | **Goal**   |Task Requester able to change the status of a task from “Assigned” to “Requested”|   
-| **Trigger** |N/A|  
-| **Pre-Condition** |Task Requester confirms that their task has not been completed |  
-| **Post-Condition**|<ol><li>Task Requester goes to the page of a task they requested</li><li>Task Requester changes the status of the task from “Assigned” to “Requested”</li></ol>| 
-| **Basic Flow** |N/A| 
+| **Trigger** |Task Requester confirms that their task has not been completed |  
+| **Pre-Condition** |N/A |
+| **Post-Condition** |On success, the task will now be available to be bid on again| 
+| **Basic Flow**|<ol><li>Task Requester goes to the page of a task they requested</li><li>Task Requester changes the status of the task from “Assigned” to “Requested”</li></ol>| 
 | **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** |TaskStatusCompleted| 
+| **Related Artifacts** |TaskStatusCompleted (US 07.01.01)| 
 
 ## Offline Behaviour
 
@@ -419,7 +419,7 @@ Use Case 24:
 | **Pre-Condition** |Task Requester has a photo they want to post or wants to take a picture with the camera on their device |  
 | **Post-Condition**|On success, the task will now have a photo or multiple photos | 
 | **Basic Flow** |<ol><li>Task Requester goes to the “Edit Task” or “New Task” page of a task they requested</li><li>Task Requester presses the “Add Photo” button</li><li>Task Requester either takes a photo with their camera or selects a photo they already have on their device</li><li>The selected photo or photos are posted on the “Task Details” page</li></ol>| 
-| **Exceptions** |N/A |    
+| **Exceptions** ||    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -432,14 +432,14 @@ Use Case 25:
 | ------------- |:-------------| 
 | **Participating Actors**     |Task Requester and Task Provider | 
 | **Goal**   |Task Requester and Task Provider can view any attached photos for a task |   
-| **Trigger** |N/A |  
-| **Pre-Condition** |Task Requester and Task Provider are on the “Task Details” page |  
+| **Trigger** |Task Requester and Task Provider click on the “Task Details” page |  
+| **Pre-Condition** |N/A |  
 | **Post-Condition**|On success, Task Requester and Task Provider can see the photos on the “Task Details” page | 
 | **Basic Flow** |<ol><li>Task Requester and Task Provider are on the “Task Details” page</li><li>Photos are viewable to the Task Requester and Task Provider</li></ol>| 
-| **Exceptions** |N/A |    
+| **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** |PostPhoto | 
+| **Related Artifacts** |PostPhoto (US 09.01.01)| 
 
 #### US 09.03.01: As a sys admin, I want each photograph to be under 65536 bytes in size.
 
@@ -454,7 +454,7 @@ Use Case 26:
 | **Post-Condition**|On success, all photos that are posted within the app will be less than or equal to 65536 bytes  | 
 | **Basic Flow** |<ol><li>Task Requester or Task Provider attempts to post a task photo or profile photo</li><li>Sys Admin checks if posted photo meets size requirements</li></ol>| 
 | **Exceptions** |1. If a photo is above 65536 bytes, the Sys Admin will not allow the user to post the photo |    
-| **Includes** |PostPhoto |  
+| **Includes** |PostPhoto (US 09.01.01)|  
 | **Extends** | |  
 | **Related Artifacts** | | 
 
@@ -472,7 +472,7 @@ Use Case 27:
 | **Pre-Condition** |Task Requester has a geographical location that is related to said task |  
 | **Post-Condition**|On success, Task Requester or Task Provider can view a geographical location of task on a map | 
 | **Basic Flow** |<ol><li>Task Requester clicks on a said task to view its “Task Details” page</li><li>Task Requester clicks on the “Add Photos” button on the “Task Details” page</li><li>Task Requester specifies a geographical location on a map to displayed to other users</li></ol>| 
-| **Exceptions** |N/A |    
+| **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | | 
@@ -485,11 +485,11 @@ Use Case 28:
 | ------------- |:-------------| 
 | **Participating Actors**     |Task Requester or Task Provider | 
 | **Goal **   |Task Requester or Task Provider able to view a geographical location on a map related to said task |   
-| **Trigger** |N/A |  
-| **Pre-Condition** |Task Requester and Task Provider are on the “Task Details” page |  
+| **Trigger** |Task Requester and Task Provider click on the “Task Details” page|  
+| **Pre-Condition** |N/A |  
 | **Post-Condition**|On success, Task Requester and Task Provider can see a map of geographical location on the “Task Details” page | 
 | **Basic Flow** |<ol><li>Task Requester and Task Provider are on the “Task Details” page</li><li>Map of geographical location is viewable to the Task Requester and Task Provider</li></ol>| 
-| **Exceptions** |N/A |    
+| **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** |PostGeoLocation (US 10.01.01) | 
@@ -511,7 +511,9 @@ Use Case 29:
 | **Extends** |PostGeoLocation (US 10.01.01) |  
 | **Related Artifacts** | |
 
-#### US 11.01.01: WOW FACTOR - Every task created by a task requester will have a “Category” attribute.
+## "Wow" Factor
+
+#### US 11.01.01: Every task created by a task requester will have a “Category” attribute.
 
 Use Case 30:
 
@@ -526,9 +528,9 @@ Use Case 30:
 | **Exceptions** |1. If a current category does not exist, the Task Requester can select the “Other” category request a new category|    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** |CreateNewTask | 
+| **Related Artifacts** |CreateNewTask (US 01.01.01)| 
 
-#### US 11.01.02: WOW FACTOR - Every task provider can browse a task by Category. 
+#### US 11.01.02: Every task provider can browse a task by Category. 
 
 Use Case 31:
 
@@ -540,12 +542,12 @@ Use Case 31:
 | **Pre-Condition** |Task Provider has a category they want to browse |  
 | **Post-Condition**|On success, a Task Provider can browse through various categories and find related tasks | 
 | **Basic Flow** |<ol><li>Task Provider clicks the “Browse Categories” button on the home screen</li><li>Task Provider selects the category they want to browse through from the “View Categories” page</li><li>Task Provider views a list of tasks related to that category</li></ol>| 
-| **Exceptions** |N/A|    
+| **Exceptions** ||    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** |CreateNewCategory (US 11.01.01) | 
 
-#### US 11.01.03: WOW FACTOR - Every task created by a task requester will have a maximum bid associated with it.
+#### US 11.01.03: Every task created by a task requester will have a maximum bid associated with it.
 
 Use Case 32:
 
@@ -557,7 +559,7 @@ Use Case 32:
 | **Pre-Condition** |Task Requester is creating a new task |  
 | **Post-Condition**|On success, every task on the app will have a maximum bid amount | 
 | **Basic Flow** |<ol><li>Task Requester is on the “New Task” page </li><li>Task Requester types in a maximum bid amount that they’d be willing to pay for this task to be performed in the “Maximum Bid” text field</li></ol>| 
-| **Exceptions** |N/A|    
+| **Exceptions** ||    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** |CreateNewTask| 
+| **Related Artifacts** |CreateNewTask (US 01.01.01)| 
