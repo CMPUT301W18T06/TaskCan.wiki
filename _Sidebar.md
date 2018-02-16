@@ -1,3 +1,6 @@
+* [Timeline and Minutes](../wiki/Timeline-and-Minutes)
+    * [Timeline](../wiki/Timeline-and-Minutes#timeline)
+    * [Minutes](../wiki/Timeline-and-Minutes#minutes)
 * [Project Part 2](../wiki#project-part-2)
     * [Requirements Specifications](../wiki/Requirements-Specifications)
         * [Task Basics](../wiki/Requirements-Specifications#task-basics)
