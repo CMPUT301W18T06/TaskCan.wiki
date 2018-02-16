@@ -1,7 +1,7 @@
 ## Task Basics
 #### US 01.01.01: As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested. US 01.01.02: As a task requester, I want the maximum length of the task title to be at least 30 characters. US 01.01.03: As a task requester, I want the maximum length of the task description to be at least 300 characters.
 
-Use Case 1: Add Task
+Use Case 1: AddTask
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -19,7 +19,7 @@ Use Case 1: Add Task
 
 #### US 01.02.01: As a task requester, I want to view a list of my tasks, with their titles and statuses.
 
-Use Case 2: View Task List
+Use Case 2: ViewTaskList
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -36,7 +36,7 @@ Use Case 2: View Task List
 
 #### US 01.03.01: As a task requester, I want to edit the details for any one of my tasks.
 
-Use Case 3: Edit Task
+Use Case 3: EditTask
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -53,7 +53,7 @@ Use Case 3: Edit Task
 
 #### US 01.04.01: As a task requester, I want to delete a task of mine.
 
-Use Case 4: Delete Task
+Use Case 4: DeleteTask
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -72,7 +72,7 @@ Use Case 4: Delete Task
 
 #### US 02.01.01: As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
 
-Use Case 5: View Task Details
+Use Case 5: ViewTaskDetails
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -89,7 +89,7 @@ Use Case 5: View Task Details
 
 #### US 02.02.01: As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.
 
-Use Case 6: Task Status
+Use Case 6: TaskStatus
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -108,7 +108,7 @@ Use Case 6: Task Status
 
 #### US 03.01.01: As a user, I want a profile with a unique username and my contact information.
 
-Use Case 7: Unique Profile
+Use Case 7: UniqueProfile
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -125,7 +125,7 @@ Use Case 7: Unique Profile
 
 #### US 03.02.01: As a user, I want to edit the contact information in my profile.
 
-Use Case 8: Edit Profile
+Use Case 8: EditProfile
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -142,7 +142,7 @@ Use Case 8: Edit Profile
 
 #### US 03.03.01: As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 
-Use Case 9: View Profile
+Use Case 9: ViewProfile
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -354,7 +354,7 @@ Use Case 20: ViewAssignedTasks
 
 #### US 07.01.01: As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.
 
-Use Case 21:
+Use Case 21: TaskStatusCompleted
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -371,7 +371,7 @@ Use Case 21:
 
 #### US 07.02.01: As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
 
-Use Case 22:
+Use Case 22: TaskStatusUncompleted
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -390,7 +390,7 @@ Use Case 22:
 
 #### US 08.01.01: As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.
 
-Use Case 23:
+Use Case 23: WorkingOffline
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -409,7 +409,7 @@ Use Case 23:
 
 #### US 09.01.01: As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
 
-Use Case 24:
+Use Case 24: PostPhoto
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -426,7 +426,7 @@ Use Case 24:
 
 #### US 09.02.01: As a task requester or provider, I want to view any attached photograph for a task.
 
-Use Case 25:
+Use Case 25: ViewPhoto
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -443,7 +443,7 @@ Use Case 25:
 
 #### US 09.03.01: As a sys admin, I want each photograph to be under 65536 bytes in size.
 
-Use Case 26:
+Use Case 26: ManagePhoto
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -462,7 +462,7 @@ Use Case 26:
 
 #### US 10.01.01: As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.
 
-Use Case 27:
+Use Case 27: PostGeoLocation
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -479,7 +479,7 @@ Use Case 27:
 
 #### US 10.02.01: As a task requester or provider, I want to view any geo location for a task, on a map.
 
-Use Case 28:
+Use Case 28: ViewGeoLocation
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -496,7 +496,7 @@ Use Case 28:
 
 #### US 10.03.01: As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.
 
-Use Case 29:
+Use Case 29: TasksNearMe
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -515,7 +515,7 @@ Use Case 29:
 
 #### US 11.01.01: Every task created by a task requester will have a “Category” attribute.
 
-Use Case 30:
+Use Case 30: CreateNewCategory
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -528,11 +528,11 @@ Use Case 30:
 | **Exceptions** |1. If a current category does not exist, the Task Requester can select the “Other” category request a new category|    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** |CreateNewTask (US 01.01.01)| 
+| **Related Artifacts** |AddTask (US 01.01.01)| 
 
 #### US 11.01.02: Every task provider can browse a task by Category. 
 
-Use Case 31:
+Use Case 31: BrowseCategory
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -549,7 +549,7 @@ Use Case 31:
 
 #### US 11.01.03: Every task created by a task requester will have a maximum bid associated with it.
 
-Use Case 32:
+Use Case 32: MaxBidOnTask
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
@@ -562,4 +562,4 @@ Use Case 32:
 | **Exceptions** ||    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** |CreateNewTask (US 01.01.01)| 
+| **Related Artifacts** |AddTask (US 01.01.01)| 
