@@ -161,20 +161,20 @@ Use Case 9: View Profile
 
 #### US 04.01.01: As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords.
 
-Use Case 10:
+Use Case 10: SearchAllTasks
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | | 
-| **Goal**   | |   
-| **Trigger** | |  
-| **Pre-Condition** | |  
-| **Post-Condition**| | 
-| **Basic Flow** | | 
-| **Exceptions** | |    
+| **Participating Actors**     | Task Provider | 
+| **Goal**   | Provide a list of tasks relevant to the keywords entered by the task provider |   
+| **Trigger** | Task provider clicks the search button |  
+| **Pre-Condition** | None |  
+| **Post-Condition**| On click, all relevant tasks are displayed to the task provider that have status requested or bidded | 
+| **Basic Flow** | <ol><li>Task provider enters keywords into search bar.</li><li>Task provider clicks the search button.</li><li>System searches through all tasks creating a returnable list of relevant tasks that have status requested or bidded.</li><li>System displays this list of tasks to the user, displaying the tasks in a readable format.</li></ol>|
+| **Exceptions** | &nbsp; &nbsp; 1. User leaves the search field empty. <br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 System displays all tasks in a determined order. <br> &nbsp; &nbsp; 2. Keywords provided return no relevant tasks. <br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 System displays "no results found" on the search result page. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | |
 
 #### US 04.02.01: As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any).
 
