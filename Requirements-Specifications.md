@@ -509,4 +509,55 @@ Use Case 29:
 | **Exceptions** |1. If the Task Provider’s device does not allow the app to track their location, either ask the Task Provider to grant the app that right or display an error |    
 | **Includes** | |  
 | **Extends** |PostGeoLocation (US 10.01.01) |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | |
+
+#### US 11.01.01: WOW FACTOR - Every task created by a task requester will have a “Category” attribute.
+
+Use Case 30:
+
+| **Category** | **Description** |
+| ------------- |:-------------| 
+| **Participating Actors**     |Task Requester | 
+| **Goal**   |Task Requester will create every task with a “Category” attribute|   
+| **Trigger** |Task Requester is on the “New Task” page  |  
+| **Pre-Condition** |Task Requester is creating a new task |  
+| **Post-Condition**|On success, every task on the app will have a “Category” attribute | 
+| **Basic Flow** |<ol><li>Task Requester is creating a new task</li><li>Task Requester selects a category from the “Category” list provided on the “New Task” page</li></ol>| 
+| **Exceptions** |1. If a current category does not exist, the Task Requester can select the “Other” category request a new category|    
+| **Includes** | |  
+| **Extends** | |  
+| **Related Artifacts** |CreateNewTask | 
+
+#### US 11.01.02: WOW FACTOR - Every task provider can browse a task by Category. 
+
+Use Case 31:
+
+| **Category** | **Description** |
+| ------------- |:-------------| 
+| **Participating Actors**     |Task Provider | 
+| **Goal**   |Task Provider can browse tasks by category|   
+| **Trigger** |Task Provider clicks the “Browse Categories” button on the home screen  |  
+| **Pre-Condition** |Task Provider has a category they want to browse |  
+| **Post-Condition**|On success, a Task Provider can browse through various categories and find related tasks | 
+| **Basic Flow** |<ol><li>Task Provider clicks the “Browse Categories” button on the home screen</li><li>Task Provider selects the category they want to browse through from the “View Categories” page</li><li>Task Provider views a list of tasks related to that category</li></ol>| 
+| **Exceptions** |N/A|    
+| **Includes** | |  
+| **Extends** | |  
+| **Related Artifacts** |CreateNewCategory (US 11.01.01) | 
+
+#### US 11.01.03: WOW FACTOR - Every task created by a task requester will have a maximum bid associated with it.
+
+Use Case 32:
+
+| **Category** | **Description** |
+| ------------- |:-------------| 
+| **Participating Actors**     |Task Requester | 
+| **Goal**   |Task Requester sets every task to have a maximum bid amount that they would be willing to pay|   
+| **Trigger** |Task Requester is on the “New Task” page   |  
+| **Pre-Condition** |Task Requester is creating a new task |  
+| **Post-Condition**|On success, every task on the app will have a maximum bid amount | 
+| **Basic Flow** |<ol><li>Task Requester is on the “New Task” page </li><li>Task Requester types in a maximum bid amount that they’d be willing to pay for this task to be performed in the “Maximum Bid” text field</li></ol>| 
+| **Exceptions** |N/A|    
+| **Includes** | |  
+| **Extends** | |  
+| **Related Artifacts** |CreateNewTask| 
