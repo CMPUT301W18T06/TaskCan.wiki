@@ -45,7 +45,7 @@ Use Case 3: EditTask
 | **Trigger** | Task requester would like to modify a task detail |  
 | **Pre-Condition** | Task requester has at least one task to edit |  
 | **Post-Condition**| Task details are updated to reflect user changes | 
-| **Basic Flow** | | 
+| **Basic Flow** | <ol><li>User selects a task to edit.</li><li>System prompts for task title and brief description.</li><li>System prompts the user to edit the details.</li><li>User modifies the details and confirms changes.</li><li>System updates the changes made to task details.</li></ol>|
 | **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
@@ -62,7 +62,7 @@ Use Case 4: DeleteTask
 | **Trigger** | Task requester would like to delete a task |  
 | **Pre-Condition** | Task requester has at least one task to remove |  
 | **Post-Condition**| Specific task is removed from user’s list of tasks | 
-| **Basic Flow** | | 
+| **Basic Flow** | <ol><li>User selects a task to delete.</li><li>System asks user to confirm deletion.</li><li>User confirms.</li><li>System removes task from user task list.</li></ol>|
 | **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
@@ -81,7 +81,7 @@ Use Case 5: ViewTaskDetails
 | **Trigger** | User would like to view the details of a specific task |  
 | **Pre-Condition** | User knows which task they would like to view |  
 | **Post-Condition**| System displays the taks details to the user | 
-| **Basic Flow** | | 
+| **Basic Flow** | <ol><li>User selects a task to view.</li><li>System fetches information from database.</li><li>System displays details of the task including title, description, status and lowest bid.</li></ol>|
 | **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
@@ -98,7 +98,7 @@ Use Case 6: TaskStatus
 | **Trigger** | Task requester creates a new task |  
 | **Pre-Condition** | There is at least one task |  
 | **Post-Condition**| Tasks will show their status of completion | 
-| **Basic Flow** | | 
+| **Basic Flow** | <ol><li>Task requester posts a task.</li><li>System creates a task with status: requested.</li><li>Task provider bids on the task.</li><li>Task status changes to bidded.</li><li>Task requester accepts a bid on the task.</li><li>Task status changes to assigned.</li><li>Task provider indicates they completed the task.</li><li>Task status changes to done.</li></ol>|
 | **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
@@ -117,7 +117,7 @@ Use Case 7: UniqueProfile
 | **Trigger** | User creates an account for the app |  
 | **Pre-Condition** | N/A |  
 | **Post-Condition**| User will have a unique profile | 
-| **Basic Flow** | | 
+| **Basic Flow** | <ol><li>User creates an account.</li><li>System prompts user for contact information.</li><li>User enters contact information and confirms.</li><li>System creates user profile.</li></ol>|
 | **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
@@ -134,7 +134,7 @@ Use Case 8: EditProfile
 | **Trigger** | User would like to modify the contact information in their profile |  
 | **Pre-Condition** | N/A |  
 | **Post-Condition**| User profile is updated to reflect changes made by the user | 
-| **Basic Flow** | | 
+| **Basic Flow** | <ol><li>User indicates they want to modify details in their profile.</li><li>System prompts user to edit details.</li><li>User modifies their contact information and confirms changes.</li><li>System updates user profile to reflect changes made.</li></ol>|
 | **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
@@ -151,7 +151,7 @@ Use Case 9: ViewProfile
 | **Trigger** | User would like to view another user’s profile |  
 | **Pre-Condition** | Username is shown and profile is accessible by the user |  
 | **Post-Condition**| System displays another user’s contact information to the user | 
-| **Basic Flow** | | 
+| **Basic Flow** | <ol><li>User indicates they want to view the profile of a username.</li><li>System fetches information from database.</li><li>System displays that user’s contact information to the user.</li></ol>|
 | **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
