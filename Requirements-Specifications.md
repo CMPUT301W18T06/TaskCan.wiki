@@ -207,7 +207,7 @@ Use Case 12: MakeABid
 | **Pre-Condition** | Task provider has selected a task that has status, requested or bidded |  
 | **Post-Condition**| On click, the bid is made and the screen is updated to reflect the new bid. | 
 | **Basic Flow** | <ol><li>Task provider selects a task that has status, requested or bidded.</li><li>Task provider enters a monetary amount into the field available.</li><li>Task provider clicks the 'Make Bid' button.</li><li>System contacts the server and updates the server information with the new bid.</li><li>Activity reloads task data reflecting the new bid that has been made.</li></ol>|
-| **Exceptions** | <ol><li>User enters an invalid monetary amount.<ol><li>System sends an error message that the amount was invalid.</li></li></ol> <br> &nbsp; &nbsp; 2. The task provider is unable to connect to the server. <br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 System displays error that it could not contact the server and to try again later. <br> &nbsp; &nbsp; &nbsp; &nbsp; 2.2 Provide option to send once application can contact the server. (To be decided) |    
+| **Exceptions** | <ol><li>User enters an invalid monetary amount.<ol><li>System sends an error message that the amount was invalid.</li></ol></li><li>The task provider is unable to connect to the server.<ol><li>System displays error that it could not contact the server and to try again later.</li><li>Provide option to send once application can contact the server. (To be decided)</li></ol></li></ol> |    
 | **Includes** | |  
 | **Extends** | |  
 | **Related Artifacts** | |
