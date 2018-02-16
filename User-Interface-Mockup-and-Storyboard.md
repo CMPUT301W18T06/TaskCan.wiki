@@ -1,7 +1,7 @@
-## Mockup
+### Mockup
 ![alt text][mockup]
 ------
-##### Storyboard
+### Storyboard
 ![alt text][storyboard]
 
 ------
