@@ -10,7 +10,7 @@ Welcome to TaskCan Wiki. Please refer to side bar for additional pages.
 4. [Glossary and Information Sources](../wiki/Glossary-and-Information-Sources)
 
 ## Project Part 3
-
+2. [Object-Oriented Analysis and Design](../wiki/Object-Oriented-Analysis-and-Design)
 
 ## Project Part 4
 
