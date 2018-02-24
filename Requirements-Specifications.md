@@ -93,7 +93,7 @@ Use Case 6: TaskStatus
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | User (Task Requester or Provider) | 
+| **Participating Actors**     | Task Requester or Provider | 
 | **Goal**   | Tasks will indicate their status based on completion progress |   
 | **Trigger** | Task requester creates a new task |  
 | **Pre-Condition** | There is at least one task |  
@@ -112,7 +112,7 @@ Use Case 7: UniqueProfile
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | User | 
+| **Participating Actors**     | Task Requester or Provider | 
 | **Goal**   | Each user will have a unique profile |   
 | **Trigger** | User creates an account for the app |  
 | **Pre-Condition** | N/A |  
@@ -129,7 +129,7 @@ Use Case 8: EditProfile
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | User | 
+| **Participating Actors**     | Task Requester or Provider | 
 | **Goal**   | Modify the information in user’s profile |   
 | **Trigger** | User would like to modify the contact information in their profile |  
 | **Pre-Condition** | N/A |  
@@ -146,7 +146,7 @@ Use Case 9: ViewProfile
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
-| **Participating Actors**     | User | 
+| **Participating Actors**     | Task Requester or Provider | 
 | **Goal**   | Display another user’s contact information to the user |   
 | **Trigger** | User would like to view another user’s profile |  
 | **Pre-Condition** | Username is shown and profile is accessible by the user |  
