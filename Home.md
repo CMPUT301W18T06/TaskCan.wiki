@@ -15,3 +15,6 @@ Welcome to TaskCan Wiki. Please refer to side bar for additional pages.
 ## Project Part 4
 
 ## Project Part 5
+
+## Reference Documentation
+* [User Stories](../wiki/User-Stories)
