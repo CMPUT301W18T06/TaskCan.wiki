@@ -13,6 +13,7 @@
         * [Offline Behaviour](../wiki/Requirements-Specifications#offline-behaviour)
         * [Photographs](../wiki/Requirements-Specifications#photographs)
         * [Geolocation and Maps](../wiki/Requirements-Specifications#geolocation-and-maps)
+        * [Wow Factors](../wiki/Requirements-Specifications#wow-factor)
     * [User Interface Mockup and Storyboard](../wiki/User-Interface-Mockup-and-Storyboard)
     * [Release Planning](../wiki/Release-Planning)
     * [Glossary and Information Sources](../wiki/Glossary-and-Information-Sources)
