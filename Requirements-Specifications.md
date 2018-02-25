@@ -210,7 +210,7 @@ Use Case 12: MakeABid
 | **Exceptions** | &nbsp; &nbsp; 1. User enters an invalid monetary amount.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 System sends an error message that the amount was invalid.<br> &nbsp; &nbsp; 2. The task provider is unable to connect to the server.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 System displays error that it could not contact the server and to try again later.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.2 Provide option to send once application can contact the server. (To be decided) |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | |
+| **Related Artifacts** | [US 05.01.01](../wiki/User-Stories#us-050101) |
 
 #### US 05.02.01: As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
 
@@ -227,7 +227,7 @@ Use Case 13: ViewMyBids
 | **Exceptions** | &nbsp; &nbsp; 1. The task provider has not bid on any tasks.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 Display a message on the My Bids page, saying 'No Tasks'.<br> &nbsp; &nbsp; 2. The server is inaccessible and the cache does not exist.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 Display 'No Tasks' on My Bids page along with a message that the server could not be contacted. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | |
+| **Related Artifacts** | [US 05.02.01](../wiki/User-Stories#us-050201)  |
 
 #### US 05.03.01: As a task requester, I want to be notified of a bid on my tasks.
 
@@ -244,7 +244,7 @@ Use Case 14: BidNotification
 | **Exceptions** | &nbsp; &nbsp; 1. The server cannot access the task requester's device.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 The server attempts to send the data at a timed interval until received.<br> &nbsp; &nbsp; 2. Notifications are turned off by the requester.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 The app places a red dot on their profile so the requester can see that they have received a bid when they open the app. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 05.03.01](../wiki/User-Stories#us-050301)  | 
 
 #### US 05.04.01: As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.
 
@@ -261,7 +261,7 @@ Use Case 15: ViewMyTasks
 | **Exceptions** | &nbsp; &nbsp; 1. The task requester has no valid tasks.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 Display a message on the My Tasks page, saying 'No Tasks'.<br> &nbsp; &nbsp; 2. The server is inaccessible and the cache does not exist.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 Display 'No Tasks' on My Tasks page along with a message that the server could not be contacted. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | |
+| **Related Artifacts** | [US 05.04.01](../wiki/User-Stories#us-050401)  |
 
 #### US 05.05.01: As a task requester, I want to view the bids on one of my tasks.
 
@@ -278,7 +278,7 @@ Use Case 16: ViewTaskBids
 | **Exceptions** | &nbsp; &nbsp; 1. The task has status requested.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 Displays an empty list under bidding history.<br> &nbsp; &nbsp; 2. System cannot load data from server or cache on task with status bidded.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 Display error message that data cannot be found.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.2 Update local data once server is reachable |
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 05.05.01](../wiki/User-Stories#us-050501)  | 
 
 #### US 05.06.01: As a task requester, I want to accept a bid on one of my tasks, setting its status to assigned, and clearing any other bids on that task.
 
@@ -295,7 +295,7 @@ Use Case 17: TaskBidAccept
 | **Exceptions** | &nbsp; &nbsp; 1. The server cannot be contacted.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 An error message saying, 'No network, try again later' is displayed.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.2 The page remains the same as the bid cannot be accepted currently. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 05.06.01](../wiki/User-Stories#us-050601)  | 
 
 #### US 05.07.01: As a task requester, I want to decline a bid on one of my tasks.
 
@@ -312,7 +312,7 @@ Use Case 18: TaskBidDecline
 | **Exceptions** | &nbsp; &nbsp; 1. The server cannot be contacted.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 An error message saying, 'No network, try again later' is displayed.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.2 The page remains the same as the bid cannot be declined currently.<br> &nbsp; &nbsp; 2. There is only one bid.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 The task status is set back to requested. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 05.07.01](../wiki/User-Stories#us-050701)  | 
 
 ## Task Assigned
 
@@ -331,7 +331,7 @@ Use Case 19: ViewAssignedBids
 | **Exceptions** | &nbsp; &nbsp; 1. The task provider has not been assigned any tasks.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 Display a message on the My Bids page, saying 'No Tasks'.<br> &nbsp; &nbsp; 2. The server is inaccessible and the cache does not exist.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 Display 'No Tasks' on My Bids page along with a message that the server could not be contacted. |    
 | **Includes** | |  
 | **Extends** | ViewMyBids (US 05.02.01) |  
-| **Related Artifacts** | |
+| **Related Artifacts** | [US 06.01.01](../wiki/User-Stories#us-060101)  |
 
 #### US 06.02.01: As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.
 
@@ -348,7 +348,7 @@ Use Case 20: ViewAssignedTasks
 | **Exceptions** | &nbsp; &nbsp; 1. The task requester has no valid tasks.<br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 Display a message on the My Tasks page, saying 'No Tasks'.<br> &nbsp; &nbsp; 2. The server is inaccessible and the cache does not exist.<br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 Display 'No Tasks' on My Tasks page along with a message that the server could not be contacted. |    
 | **Includes** | |  
 | **Extends** | ViewMyTasks |  
-| **Related Artifacts** | |
+| **Related Artifacts** | [US 06.02.01](../wiki/User-Stories#us-060201)  |
 
 ## Task Done
 
@@ -367,7 +367,7 @@ Use Case 21: TaskStatusCompleted
 | **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 07.01.01](../wiki/User-Stories#us-070101)  | 
 
 #### US 07.02.01: As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
 
@@ -384,7 +384,7 @@ Use Case 22: TaskStatusUncompleted
 | **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** |TaskStatusCompleted (US 07.01.01)| 
+| **Related Artifacts** |Use Case 21: TaskStatusCompleted ([US 07.01.01](../wiki/User-Stories#us-070101)), [US 07.02.01](../wiki/User-Stories#us-070201) | 
 
 ## Offline Behaviour
 
@@ -403,7 +403,7 @@ Use Case 23: WorkingOffline
 | **Exceptions** |1. If the task is already accepted, before an edit made by the Task Requester is synchronized to the app, then display an error |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 08.01.01](../wiki/User-Stories#us-080101) | 
 
 ## Photographs
 
@@ -422,7 +422,7 @@ Use Case 24: PostPhoto
 | **Exceptions** ||    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 09.01.01](../wiki/User-Stories#us-090101)  | 
 
 #### US 09.02.01: As a task requester or provider, I want to view any attached photograph for a task.
 
@@ -439,7 +439,7 @@ Use Case 25: ViewPhoto
 | **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** |PostPhoto (US 09.01.01)| 
+| **Related Artifacts** | Use Case 24: PostPhoto ([US 09.01.01](../wiki/User-Stories#us-090101)), [US 09.02.01](../wiki/User-Stories#us-090201) | 
 
 #### US 09.03.01: As a sys admin, I want each photograph to be under 65536 bytes in size.
 
@@ -456,7 +456,7 @@ Use Case 26: ManagePhoto
 | **Exceptions** |1. If a photo is above 65536 bytes, the Sys Admin will not allow the user to post the photo |    
 | **Includes** |PostPhoto (US 09.01.01)|  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 09.03.01](../wiki/User-Stories#us-090301)  | 
 
 ## Geolocation and Maps
 
@@ -475,7 +475,7 @@ Use Case 27: PostGeoLocation
 | **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 10.01.01](../wiki/User-Stories#us-100101)  | 
 
 #### US 10.02.01: As a task requester or provider, I want to view any geo location for a task, on a map.
 
@@ -492,7 +492,7 @@ Use Case 28: ViewGeoLocation
 | **Exceptions** | |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** |PostGeoLocation (US 10.01.01) | 
+| **Related Artifacts** | Use Case 27: PostGeoLocation ([US 10.01.01](../wiki/User-Stories#us-100101)), [US 10.02.01](../wiki/User-Stories#us-100201)  | 
 
 #### US 10.03.01: As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.
 
@@ -508,7 +508,7 @@ Use Case 29: TasksNearMe
 | **Basic Flow** |<ol><li>Task Provider clicks the “Map” button on the home screen</li><li>App displays the Task Provider’s current location</li><li>A map of tasks in a 5km radius of the Task Provider will be displayed</li></ol>| 
 | **Exceptions** |1. If the Task Provider’s device does not allow the app to track their location, either ask the Task Provider to grant the app that right or display an error |    
 | **Includes** | |  
-| **Extends** |PostGeoLocation (US 10.01.01) |  
+| **Extends** | Use Case 27: PostGeoLocation ([US 10.01.01](../wiki/User-Stories#us-100101)), [US 10.03.01](../wiki/User-Stories#us-100301)  |  
 | **Related Artifacts** | |
 
 ## "Wow" Factor
@@ -528,7 +528,7 @@ Use Case 30: CreateNewCategory
 | **Exceptions** |1. If a current category does not exist, the Task Requester can select the “Other” category request a new category|    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** |AddTask (US 01.01.01)| 
+| **Related Artifacts** | Use Case 1: AddTask ([US 01.01.01](../wiki/User-Stories#us-010101) )| 
 
 #### US 11.01.02: Every task provider can browse a task by Category. 
 
@@ -545,7 +545,7 @@ Use Case 31: BrowseCategory
 | **Exceptions** ||    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** |CreateNewCategory (US 11.01.01) | 
+| **Related Artifacts** | Use Case 30: CreateNewCategory (US 11.01.01) | 
 
 #### US 11.01.03: Every task created by a task requester will have a maximum bid associated with it.
 
@@ -562,4 +562,4 @@ Use Case 32: MaxBidOnTask
 | **Exceptions** ||    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** |AddTask (US 01.01.01)| 
+| **Related Artifacts** | Use Case 1: AddTask ([US 01.01.01](../wiki/User-Stories#us-010101) )| 
