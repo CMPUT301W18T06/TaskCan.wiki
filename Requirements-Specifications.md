@@ -454,7 +454,7 @@ Use Case 26: ManagePhoto
 | **Post-Condition**|On success, all photos that are posted within the app will be less than or equal to 65536 bytes  | 
 | **Basic Flow** |<ol><li>Task Requester or Task Provider attempts to post a task photo or profile photo</li><li>Sys Admin checks if posted photo meets size requirements</li></ol>| 
 | **Exceptions** |1. If a photo is above 65536 bytes, the Sys Admin will not allow the user to post the photo |    
-| **Includes** |PostPhoto (US 09.01.01)|  
+| **Includes** |PostPhoto [US 09.01.01](../wiki/User-Stories#us-090101)|  
 | **Extends** | |  
 | **Related Artifacts** | [US 09.03.01](../wiki/User-Stories#us-090301)  | 
 
@@ -508,12 +508,12 @@ Use Case 29: TasksNearMe
 | **Basic Flow** |<ol><li>Task Provider clicks the “Map” button on the home screen</li><li>App displays the Task Provider’s current location</li><li>A map of tasks in a 5km radius of the Task Provider will be displayed</li></ol>| 
 | **Exceptions** |1. If the Task Provider’s device does not allow the app to track their location, either ask the Task Provider to grant the app that right or display an error |    
 | **Includes** | |  
-| **Extends** | Use Case 27: PostGeoLocation ([US 10.01.01](../wiki/User-Stories#us-100101)), [US 10.03.01](../wiki/User-Stories#us-100301)  |  
-| **Related Artifacts** | |
+| **Extends** | |  
+| **Related Artifacts** |Use Case 27: PostGeoLocation ([US 10.01.01](../wiki/User-Stories#us-100101)), [US 10.03.01](../wiki/User-Stories#us-100301) |
 
 ## "Wow" Factor
 
-#### US 11.01.01: Every task created by a task requester will have a “Category” attribute.
+#### Every task created by a task requester will have a “Category” attribute.
 
 Use Case 30: CreateNewCategory
 
@@ -530,7 +530,7 @@ Use Case 30: CreateNewCategory
 | **Extends** | |  
 | **Related Artifacts** | Use Case 1: AddTask ([US 01.01.01](../wiki/User-Stories#us-010101) )| 
 
-#### US 11.01.02: Every task provider can browse a task by Category. 
+#### Every task provider can browse a task by Category. 
 
 Use Case 31: BrowseCategory
 
@@ -545,9 +545,9 @@ Use Case 31: BrowseCategory
 | **Exceptions** ||    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | Use Case 30: CreateNewCategory (US 11.01.01) | 
+| **Related Artifacts** | Use Case 30: CreateNewCategory | 
 
-#### US 11.01.03: Every task created by a task requester will have a maximum bid associated with it.
+#### Every task created by a task requester will have a maximum bid associated with it.
 
 Use Case 32: MaxBidOnTask
 
@@ -562,4 +562,4 @@ Use Case 32: MaxBidOnTask
 | **Exceptions** ||    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | Use Case 1: AddTask ([US 01.01.01](../wiki/User-Stories#us-010101) )| 
+| **Related Artifacts** | Use Case 1: AddTask ([US 01.01.01](../wiki/User-Stories#us-010101))| 
