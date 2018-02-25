@@ -14,7 +14,7 @@ Use Case 1: AddTask
 | **Exceptions** | &nbsp; &nbsp; 3. User does not fill out a title or description OR character limit exceeded.<br> &nbsp; &nbsp; &nbsp; &nbsp; 3.1 System indicates the error and prompts the user again. <br> &nbsp; &nbsp; &nbsp; &nbsp; 3.2 User enters the task details and confirms.<br> &nbsp; &nbsp; &nbsp; &nbsp; 3.3 System adds the new task. <br> &nbsp; &nbsp; 4. System is unable to add task. <br> &nbsp; &nbsp; &nbsp; &nbsp; 4.1 System presents an error to the user. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | |  
+| **Related Artifacts** | [US 01.01.01](../wiki/User-Stories#us-010101), [US 01.01.02](../wiki/User-Stories#us-010102), [US 01.01.03](../wiki/User-Stories#us-010103) |  
 
 
 #### US 01.02.01: As a task requester, I want to view a list of my tasks, with their titles and statuses.
@@ -32,7 +32,7 @@ Use Case 2: ViewTaskList
 | **Exceptions** | &nbsp; &nbsp; 3. User has no task postings. <br> &nbsp; &nbsp; &nbsp; &nbsp; 3.1 No tasks are displayed.|    
 | **Includes** | ViewMyTasks (US 05.04.01)<br>ViewAssignedTasks (US 06.02.01) |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 01.02.01](../wiki/User-Stories#us-010201) |
 
 #### US 01.03.01: As a task requester, I want to edit the details for any one of my tasks.
 
@@ -49,7 +49,7 @@ Use Case 3: EditTask
 | **Exceptions** | &nbsp; &nbsp; 2. User cancels modification. <br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 System closes prompt and makes no changes to the task. <br> &nbsp; &nbsp; 4. System fails to update profile changes. <br> &nbsp; &nbsp; &nbsp; &nbsp; 4.1 System presents an error to the user. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 01.03.01](../wiki/User-Stories#us-010301) |
 
 #### US 01.04.01: As a task requester, I want to delete a task of mine.
 
@@ -66,7 +66,7 @@ Use Case 4: DeleteTask
 | **Exceptions** | &nbsp; &nbsp; 2. User cancels task deletion. <br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 System closes prompt and makes no changes to task list. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 01.04.01](../wiki/User-Stories#us-010401) |
 
 ## Task Details
 
@@ -85,7 +85,7 @@ Use Case 5: ViewTaskDetails
 | **Exceptions** | &nbsp; &nbsp; 2. System fails to fetch information. <br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 Error is presented to the user. |    
 | **Includes** | ViewTaskBids (US 05.05.01) <br>|  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 02.01.01](../wiki/User-Stories#us-020101) |
 
 #### US 02.02.01: As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.
 
@@ -102,7 +102,7 @@ Use Case 6: TaskStatus
 | **Exceptions** | &nbsp; &nbsp; No exceptions. |    
 | **Includes** | TaskStatusCompleted (US 07.01.01) <br>TaskStatusUncompleted (US 07.02.01) |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 02.02.01](../wiki/User-Stories#us-020201) |
 
 ## User Profile
 
@@ -121,7 +121,7 @@ Use Case 7: UniqueProfile
 | **Exceptions** | &nbsp; &nbsp; 4. System fails to save information. <br> &nbsp; &nbsp; &nbsp; &nbsp; 4.1 Error is presented to the user. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | EditProfile (US 03.02.01) | 
+| **Related Artifacts** | Use Case 8: EditProfile ([US 03.02.01](../wiki/User-Stories#us-030201)), [US 03.01.01](../wiki/User-Stories#us-030101) | 
 
 #### US 03.02.01: As a user, I want to edit the contact information in my profile.
 
@@ -138,7 +138,7 @@ Use Case 8: EditProfile
 | **Exceptions** | &nbsp; &nbsp; 2. User cancels modification. <br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 System closes prompt and makes no changes to user profile. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 03.02.01](../wiki/User-Stories#us-030201) | 
 
 #### US 03.03.01: As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 
@@ -155,7 +155,7 @@ Use Case 9: ViewProfile
 | **Exceptions** | &nbsp; &nbsp; 4. System fails to retrieve information. <br> &nbsp; &nbsp; &nbsp; &nbsp; 4.1 Error is presented to the user. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | | 
+| **Related Artifacts** | [US 03.03.01](../wiki/User-Stories#us-030301) | 
 
 ## Searching
 
@@ -174,7 +174,7 @@ Use Case 10: SearchTasks
 | **Exceptions** | &nbsp; &nbsp; 1. User leaves the search field empty. <br> &nbsp; &nbsp; &nbsp; &nbsp; 1.1 System displays all tasks in a determined order. <br> &nbsp; &nbsp; 2. Keywords provided return no relevant tasks. <br> &nbsp; &nbsp; &nbsp; &nbsp; 2.1 System displays "no results found" on the search result page. |    
 | **Includes** | |  
 | **Extends** | |  
-| **Related Artifacts** | |
+| **Related Artifacts** | [US 04.01.01](../wiki/User-Stories#us-040101) |
 
 #### US 04.02.01: As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any).
 
@@ -191,7 +191,7 @@ Use Case 11: SearchResultInfo
 | **Exceptions** | N/A |    
 | **Includes** | |  
 | **Extends** | SearchTasks |  
-| **Related Artifacts** | |
+| **Related Artifacts** | [US 04.02.01](../wiki/User-Stories#us-040201) |
 
 ## Task Bidding
 
