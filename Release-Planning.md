@@ -30,7 +30,8 @@ Our team will push the completion of all use cases up to Geolocation and Maps (U
 |25|ViewPhoto|User should be able to view posted photos that are part of a task description|
 |26|ManagePhoto|Administrator can ensure the individual posted photos does not exceed the set maximum size|
 # Project 5 Targets
-Our team will push the completion of all use cases, including Geolocation and Maps (US 10.0x.0x) (Use Case 27+), in their perfect and "meant to be" form. Meaning that the application should be bug free, visually pleasing, and should run smoothly when operated by any person.
+Our team will push the completion of all use cases, including Geolocation and Maps (US 10.0x.0x) (Use Case 27+), in their perfect and "meant to be" form. Meaning that the application should be bug free, visually pleasing, and should run smoothly when operated by any person.  
+
 |Case Number|Case Name|Case Description|
 |-----------|---------|----------------|
 |27|PostGeoLocation|User should be able to post the geolocation that he/her want the his/her task to be done|
