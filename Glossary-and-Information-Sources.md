@@ -1,30 +1,30 @@
 # Terms
-**Administrator**: the person with authority to act on behalf of a registry user entity on administrative matters in dealings within the TaskCan application.  
-**Assigned**: status of a task that the requester has accepted a bid for.  
-**Bid**: is an action of Task Provider to show his or her willingness to bring the task to a completion  
-         is an amount of currency measured in Canadian Dollars that represents the willingness of the Task Provider  
-**Bidded**: status of a task that has at least one bid.  
-**Bidder**: refer to the Task Provider  
+**Administrator**: a person who manages  
+**Assign**: to give or allocate  
+**Bid**: to offer (a certain sum) as the price one will pay or charge  
+         an act or instance of bidding  
+**Bidded**: past tense of Bid  
+**Bidder**: a person who Bidded  
 **Contact Information**: the information to reach a user   
-**Current Bid**: is the lowest bid on a task  
-**Display Name**: is a identifiable information that can be viewed by application users  
-**Done**: status of a task that has been completed.  
-**Location**: the geolocation of a user device    
-**Maximum Bid**: set by task requester as the maximum amount they are willing to pay a for that task. If not set providers can bid up to any amount.  
-**Password**: is a one of the two unique private identifiable information for each user  
-**Post**: is a action of Task Requester to demonstrate the desire of having a task to be completed by having the desire made public  
-**Poster**:  refer to the Task Requester  
-**Registration**: the process of enrollment from a strange entity with the TaskCan application to become a user  
-**Requested**: status of task that is not yet completed.  
-**Search**: the act of looking for a task out of interest or for bidding  
-**Sign In**: the process of allowing users to have access to the TaskCan application.  
-**Sign Out**: the process of declining users access to the TaskCan application.  
-**Task Provider**: the person whom expressed the desire of completing another requestor's job by publicly engage in bidding on posts in TaskCan applications.  
-**Task Requestor**: the user whom expresses the desire of trading for a completion of a personal job by publicly posting in TaskCan application.  
-**Task Status**: the stage of which a task is at currently, and it is limited to Requested, Bidded, Assigned or Done.  
-**Task**: is a personal task posted by a Task Requestor and for Task Providers to bid on  
-**User**: encompasses Bidder, Task Provider, Task Requestor
-**Username**: is a one of the two unique private identifiable information for each user  
+**Current Bid**: the most recent bid on a task  
+**Display Name**: a user's preferred name online  
+**Complete**: finished; ended; concluded  
+**Location**: a place of settlement, activity, or residence    
+**Maximum Bid**: the maximum allowable bid  
+**Password**: a word or other string of characters, sometimes kept secret or confidential, that must be supplied by a user in order to gain full or partial access to a this app  
+**Post**: to bring to public notice by or as by a poster  
+**Poster**:  a person who posts  
+**Registration**: the act of registering  
+**Request**: the act of asking for something to be given or done  
+**Search**: to explore or examine in order to discover  
+**Sign In**: to log in  
+**Sign Out**: to log out  
+**Task Provider**: the bidder  
+**Task Requestor**: the poster  
+**Task Status**: the stage of which a task is at currently  
+**Task**: a definite piece of work assigned to, falling to, or expected of a person  
+**User**: an individual that uses the application  
+**Username**: an uniquely identifiable email address  
 # License
 MIT License  
 Copyright (c) [2018] [TaskCan]  
