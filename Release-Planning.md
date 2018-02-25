@@ -1,5 +1,6 @@
 # Project 4 Targets
 Our team will push the completion of all use cases up to Geolocation and Maps (US 10.0x.0x) (Use Case 27+), exclusively, in their most primitive form. Meaning that the application should run smoothly and be able to use by a person with expert technical background.  
+
 | Command | Description |
 | --- | --- |
 | `git status` | List all *new or modified* files |
