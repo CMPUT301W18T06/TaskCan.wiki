@@ -22,6 +22,7 @@
         * [Competitors](../wiki/Glossary-and-Information-Sources#competitors)
         * [References](../wiki/Glossary-and-Information-Sources#references)
 * [Project Part 3](../wiki#project-part-3)
+        * [Object-Oriented Analysis and Design](..wiki/Object-Oriented-Analysis-and-Design)
 * [Project Part 4](../wiki#project-part-4)
 * [Project Part 5](../wiki#project-part-5)
 * [Reference Documentation](../wiki#reference-documentation)
