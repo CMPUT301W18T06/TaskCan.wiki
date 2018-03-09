@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W18T06/TaskCan/blob/master/Documentation/TaskCanUML_(1).png)
+![](https://github.com/CMPUT301W18T06/TaskCan/blob/master/Documentation/TaskCanUML1.png)
