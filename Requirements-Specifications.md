@@ -456,7 +456,7 @@
 
 ## "Wow" Factor
 
-#### Use Case 30: CreateNewCategory
+#### Use Case 30: AddCategoryToTask
 
 | **Category** | **Description** |
 | ------------- |:-------------| 
