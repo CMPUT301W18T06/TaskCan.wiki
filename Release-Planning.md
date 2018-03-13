@@ -17,6 +17,10 @@
 |24|PostPhoto|User should be able to post photos as a part of the task description|
 |25|ViewPhoto|User should be able to view posted photos that are part of a task description|
 |26|ManagePhoto|Administrator can ensure the individual posted photos does not exceed the set maximum size|
+|30|AddCategoryToTask|Requester can select one of the predefined categories to assign to their task|
+|32|MaxBidOnTask|Requester can set a max bid on one of their tasks|
+
+
 
 # Project 5 Targets
 Our team will push the completion of all use cases, including Geolocation and Maps (US 10.0x.0x) (Use Case 27+), in their perfect and "meant to be" form. Meaning that the application should be bug free, visually pleasing, and should run smoothly when operated by any person.  
@@ -37,5 +41,6 @@ Our team will push the completion of all use cases, including Geolocation and Ma
 |27|PostGeoLocation|User should be able to post the geolocation that he/her want the his/her task to be done|
 |28|ViewGeoLocation|User should be able to view the geolocation that the other users want their task to be done|
 |29|TasksNearMe|User should be able to search by a set geolocation with maximum perimeters|
+|31|BrowseCategory|User can browse tasks by category|
 
 **please refer to [Timeline and Minutes](../wiki/Timeline-and-Minutes) for detailed information**
