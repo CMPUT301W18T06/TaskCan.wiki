@@ -10,7 +10,7 @@
 |6|TaskStatus|Task Status should be editable by user|
 |7|UniqueProfile|User should be able to obtain an unique profile|
 |8|EditProfile|User should be able to edit their own profile|
-|9|ViewProfile|User should be able to view other users' profile|
+|9|ViewProfile|User should be able to view other users' profile where ever a username is displayed|
 |15|ViewMyTasks|User should be able to view his/her own posted tasks that have status 'Bidded'|
 |21|TaskStatusCompleted|User should be able to update his/her task status from "Assigned" to "Done"|
 |22|TaskStatusUncompleted|User should be able to update his/her task status from "Assigned" to "Requested"|
