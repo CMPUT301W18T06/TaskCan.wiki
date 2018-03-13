@@ -448,7 +448,7 @@
 | **Trigger** |Task Provider clicks the “Map” button on the home screen  |  
 | **Pre-Condition** |Task Provider’s device must allow the app to track their current location |  
 | **Post-Condition**|On success, a map of tasks in a 5km radius of the Task Provider will be displayed | 
-| **Basic Flow** |<ol><li>Task Provider clicks the “Map” button on the home screen</li><li>App displays the Task Provider’s current location</li><li>A map of tasks in a 5km radius of the Task Provider will be displayed</li></ol>| 
+| **Basic Flow** |<ol><li>Task Provider selects "Map” from the home screen</li><li>App displays the Task Provider’s current location</li><li>A map of tasks in a 5km radius of the Task Provider's current location</li></ol>| 
 | **Exceptions** |1. If the Task Provider’s device does not allow the app to track their location, either ask the Task Provider to grant the app that right or display an error |    
 | **Includes** | |  
 | **Extends** | |  
