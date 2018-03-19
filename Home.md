@@ -19,7 +19,7 @@ Welcome to TaskCan Wiki. Please refer to side bar for additional pages.
 4. [Object-Oriented Design](../blob/master/doc/Part4UML.png)
 5. [Release Planning](../wiki/Release-Planning#project-5-targets)
 6. Reuse Statement
-* <i>Instances of software reuse are documented within the code. </i>
+** <i>Instances of software reuse are documented within the code. </i>
 
 ## Project Part 5
 
