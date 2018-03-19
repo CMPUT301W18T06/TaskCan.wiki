@@ -10,8 +10,6 @@
 |6|TaskStatus|Task Status should be editable by user|
 |7|UniqueProfile|User should be able to obtain an unique profile|
 |8|EditProfile|User should be able to edit their own profile|
-|9|ViewProfile|User should be able to view other users' profile where ever a username is displayed|
-|15|ViewMyTasks|User should be able to view his/her own posted tasks that have status 'Bidded'|
 |21|TaskStatusCompleted|User should be able to update his/her task status from "Assigned" to "Done"|
 |22|TaskStatusUncompleted|User should be able to update his/her task status from "Assigned" to "Requested"|
 |24|PostPhoto|User should be able to post photos as a part of the task description|
@@ -25,11 +23,13 @@
 
 |Case Number|Case Name|Case Description|
 |-----------|---------|----------------|
+|9|ViewProfile|User should be able to view other users' profile where ever a username is displayed|
 |10|SearchTasks|User should be able to search for tasks by name, description, or category|
 |11|SearchResultInfo|User should be able to receive some kind of visual results after search tasks|
 |12|MakeABid|User can make a bid to a posted task by another user|
 |13|ViewMyBids|User should be able to view his/her own bid history on different tasks|
 |14|BidNotification|User should receive an notification when there is a new bid for his/her posted task|
+|15|ViewMyTasks|User should be able to view his/her own posted tasks that have status 'Bidded'|
 |16|ViewTaskBids|User should be able to view the bids on one of their tasks|
 |17|TaskBidAccept|User should be able to accept a bid for his/her posted task|
 |18|TaskBidDecline|User should be able to decline a bid for his/her posted task|
