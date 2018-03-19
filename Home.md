@@ -13,6 +13,12 @@ Welcome to TaskCan Wiki. Please refer to side bar for additional pages.
 2. [Object-Oriented Analysis and Design](../wiki/Object-Oriented-Analysis-and-Design)
 
 ## Project Part 4
+1. [Code Base Prototype](../tree/master/app/src)
+2. [Code Documentation](../tree/master/doc/javadoc)
+3. [Test Cases](../tree/master/app/src/test/java/com/example/n8tech/taskcan)
+4. [Object-Oriented Design](../blob/master/doc/Part4UML.png)
+5. [Release Planning](../wiki/Release-Planning#project-5-targets)
+6. [Reuse Statement](../wiki)
 
 ## Project Part 5
 
