@@ -2,6 +2,6 @@
 [[images/TaskCanMockup.png]]
 ------
 ### Storyboard
-[[images/TaskCanStoryBoard.png]]
+[[images/Part4Storyboard.png]]
 ------
 
