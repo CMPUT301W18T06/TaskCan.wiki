@@ -1,1 +1,1 @@
-[[images/ProjectPart5UML.png]]
+[[/images/ProjectPart5UML.png]]
