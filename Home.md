@@ -37,7 +37,7 @@ Welcome to TaskCan Wiki. Please refer to side bar for additional pages.
 6. [Reuse Statements](../wiki/Reuse-Statements)
 
 ## Promotional Video
-[![Video](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=mfma3uUDDoM&feature=youtu.be)
+[![Video]](https://www.youtube.com/watch?v=mfma3uUDDoM&feature=youtu.be)
 
 ## Reference Documentation
 * [User Stories](../wiki/User-Stories)
