@@ -41,5 +41,6 @@
 |29|TasksNearMe|User should be able to search for tasks within 5 km radius of their current location|
 |31|BrowseCategory|User can browse tasks by category from search page|
 
+
 ---
 **please refer to [Timeline and Minutes](../wiki/Timeline-and-Minutes) for detailed information**
