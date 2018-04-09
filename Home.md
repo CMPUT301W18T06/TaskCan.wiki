@@ -1,12 +1,12 @@
 Welcome to TaskCan Wiki. Please refer to side bar for additional pages.
 
 ## Snapshots of TaskCan
-<img src="https://github.com/CMPUT301W18T06/TaskCan/blob/master/doc/SignIn.png" height="400px">
-<img src="https://github.com/CMPUT301W18T06/TaskCan/blob/master/doc/Home.png" height="400px">
-<img src="https://github.com/CMPUT301W18T06/TaskCan/blob/master/doc/BrowseCategories.png" height="400px">
-<img src="https://github.com/CMPUT301W18T06/TaskCan/blob/master/doc/NavMenu.png" height="400px">
-<img src="https://github.com/CMPUT301W18T06/TaskCan/blob/master/doc/MyTaskList.png" height="400px">
-<img src="https://github.com/CMPUT301W18T06/TaskCan/blob/master/doc/TaskDetails.png" height="400px">
+<img src="https://github.com/CMPUT301W18T06/TaskCan/blob/master/doc/SignIn.png" height="300px">
+<img src="https://github.com/CMPUT301W18T06/TaskCan/blob/master/doc/Home.png" height="300px">
+<img src="https://github.com/CMPUT301W18T06/TaskCan/blob/master/doc/BrowseCategories.png" height="300px">
+<img src="https://github.com/CMPUT301W18T06/TaskCan/blob/master/doc/NavMenu.png" height="300px">
+<img src="https://github.com/CMPUT301W18T06/TaskCan/blob/master/doc/MyTaskList.png" height="300px">
+<img src="https://github.com/CMPUT301W18T06/TaskCan/blob/master/doc/TaskDetails.png" height="300px">
 
 ## Timeline and Minutes
 [Timeline and Minutes](../wiki/Timeline-and-Minutes)
