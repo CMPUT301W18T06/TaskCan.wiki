@@ -35,9 +35,7 @@ Welcome to TaskCan Wiki. Please refer to side bar for additional pages.
 4. [Object-Oriented Design](../blob/master/doc/Part4UML.png)
 5. [Release Planning](../wiki/Release-Planning#project-5-targets)
 6. [Reuse Statements](../wiki/Reuse-Statements)
-
-## Promotional Video
-[Video](https://www.youtube.com/watch?v=mfma3uUDDoM&feature=youtu.be)
+7. [Video](https://www.youtube.com/watch?v=mfma3uUDDoM&feature=youtu.be)
 
 ## Reference Documentation
 * [User Stories](../wiki/User-Stories)
