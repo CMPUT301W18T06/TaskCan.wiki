@@ -3,9 +3,6 @@ Welcome to TaskCan Wiki. Please refer to side bar for additional pages.
 ## Timeline and Minutes
 [Timeline and Minutes](../wiki/Timeline-and-Minutes)
 
-## Promotional Video
-(https://www.youtube.com/watch?v=sNGqc7yKEXA&feature=youtu.be)
-
 ## Project Part 2
 1. [Requirements Specifications](../wiki/Requirements-Specifications)
 2. [User Interface Mockup and Storyboard](../wiki/User-Interface-Mockup-and-Storyboard)
@@ -30,7 +27,9 @@ Welcome to TaskCan Wiki. Please refer to side bar for additional pages.
 4. [Object-Oriented Design](../blob/master/doc/Part4UML.png)
 5. [Release Planning](../wiki/Release-Planning#project-5-targets)
 6. [Reuse Statements](../wiki/Reuse-Statements)
-7. [Video]()
+
+## Promotional Video
+(https://www.youtube.com/watch?v=mfma3uUDDoM&feature=youtu.be)
 
 ## Reference Documentation
 * [User Stories](../wiki/User-Stories)
