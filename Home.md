@@ -3,7 +3,7 @@ Welcome to TaskCan Wiki. Please refer to side bar for additional pages.
 ## Timeline and Minutes
 [Timeline and Minutes](../wiki/Timeline-and-Minutes)
 
-##Promotional Video
+## Promotional Video
 (https://www.youtube.com/watch?v=sNGqc7yKEXA&feature=youtu.be)
 
 ## Project Part 2
