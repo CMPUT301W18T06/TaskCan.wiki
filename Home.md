@@ -32,7 +32,7 @@ Welcome to TaskCan Wiki. Please refer to side bar for additional pages.
 1. [Code Base Prototype](../tree/master/app/src)
 2. [Code Documentation](../tree/master/doc/javadoc)
 3. [Model Testing](../tree/master/app/src/test/java/com/example/n8tech/taskcan)/[Intent Testing](../tree/master/app/src/androidTest/java/com/example/n8tech/taskcan)
-4. [Object-Oriented Design](../blob/master/doc/ProjectPart4UML.png)
+4. [Object-Oriented Design](../blob/master/doc/ProjectPart5UML.png)
 5. [Release Planning](../wiki/Release-Planning#project-5-targets)
 6. [Reuse Statements](../wiki/Reuse-Statements)
 7. [Promotional Video](https://www.youtube.com/watch?v=mfma3uUDDoM&feature=youtu.be)
