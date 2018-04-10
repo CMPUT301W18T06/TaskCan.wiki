@@ -8,9 +8,6 @@ Welcome to TaskCan Wiki. Please refer to side bar for additional pages.
 <img src="https://github.com/CMPUT301W18T06/TaskCan/blob/master/doc/MyTaskList.png" height="300px">
 <img src="https://github.com/CMPUT301W18T06/TaskCan/blob/master/doc/TaskDetails.png" height="300px">
 
-## Timeline and Minutes
-[Timeline and Minutes](../wiki/Timeline-and-Minutes)
-
 ## Project Part 2
 1. [Requirements Specifications](../wiki/Requirements-Specifications)
 2. [User Interface Mockup and Storyboard](../wiki/User-Interface-Mockup-and-Storyboard)
